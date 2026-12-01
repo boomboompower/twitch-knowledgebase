@@ -6,6 +6,15 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Streaming From A Game Console                            | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=ja)                             |
+| Guest Star Getting Started                               | 01/12/2026, 9:24:44 am    | [Link](https://help.twitch.tv/s/article/guest-star-getting-started?language=ja)                                |
+| Managing Roles For Your Channel                          | 01/12/2026, 9:23:09 am    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=ja)                           |
+| Getting Started Vips                                     | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=ja)                                      |
+| Recover Watch Streaks                                    | 01/12/2026, 9:21:23 am    | [Link](https://help.twitch.tv/s/article/recover-watch-streaks?language=ja)                                     |
+| Mission Based Drops                                      | 01/12/2026, 6:40:17 am    | [Link](https://help.twitch.tv/s/article/mission-based-drops?language=ja)                                       |
+| Plus Program                                             | 01/12/2026, 6:39:46 am    | [Link](https://help.twitch.tv/s/article/plus-program?language=ja)                                              |
+| Subpoint Vs Subcount                                     | 01/12/2026, 6:39:15 am    | [Link](https://help.twitch.tv/s/article/subpoint-vs-subcount?language=ja)                                      |
+| How To Subscribe                                         | 01/12/2026, 6:39:07 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=ja)                                          |
 | Stream Together Troubleshooting Guide                    | 26/11/2026, 7:53:20 pm    | [Link](https://help.twitch.tv/s/article/stream-together-troubleshooting-guide?language=ja)                     |
 | Family Center                                            | 26/11/2026, 7:50:14 pm    | [Link](https://help.twitch.tv/s/article/family-center?language=ja)                                             |
 | Streamer Shouts                                          | 24/11/2026, 3:12:23 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=ja)                                           |
@@ -13,7 +22,6 @@
 | Cheering For Partners Affiliates                         | 21/11/2026, 8:49:26 am    | [Link](https://help.twitch.tv/s/article/cheering-for-partners-affiliates?language=ja)                          |
 | Affiliate Settings Guide                                 | 21/11/2026, 8:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-settings-guide?language=ja)                                  |
 | Partner Settings Guide                                   | 21/11/2026, 8:49:12 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=ja)                                    |
-| Managing Roles For Your Channel                          | 20/11/2026, 5:55:42 am    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=ja)                           |
 | Alerts By Twitch Faq                                     | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=ja)                                      |
 | Twitch On Tv                                             | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=ja)                                              |
 | Experiments                                              | 14/11/2026, 3:01:01 am    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                               |
@@ -25,13 +33,11 @@
 | Stream Summary                                           | 10/11/2026, 6:26:25 am    | [Link](https://help.twitch.tv/s/article/stream-summary?language=ja)                                            |
 | Streamer Recap                                           | 07/11/2026, 2:04:45 pm    | [Link](https://help.twitch.tv/s/article/streamer-recap?language=ja)                                            |
 | Date Of Birth Changes                                    | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=ja)                                     |
-| Mission Based Drops                                      | 07/11/2026, 0:24:22 pm    | [Link](https://help.twitch.tv/s/article/mission-based-drops?language=ja)                                       |
 | How To Contact Support                                   | 07/11/2026, 7:01:50 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=ja)                                    |
 | Pinata                                                   | 03/11/2026, 4:43:48 am    | [Link](https://help.twitch.tv/s/article/pinata?language=ja)                                                    |
 | Joining The Affiliate Program                            | 31/10/2026, 6:22:21 am    | [Link](https://help.twitch.tv/s/article/joining-the-affiliate-program?language=ja)                             |
 | Twitch Affiliate Program Faq                             | 31/10/2026, 6:22:10 am    | [Link](https://help.twitch.tv/s/article/twitch-affiliate-program-faq?language=ja)                              |
 | Enroll Spendable Balance                                 | 31/10/2026, 6:22:07 am    | [Link](https://help.twitch.tv/s/article/enroll-spendable-balance?language=ja)                                  |
-| How To Subscribe                                         | 31/10/2026, 6:20:10 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=ja)                                          |
 | Managing Subscription Tiers                              | 31/10/2026, 6:20:01 am    | [Link](https://help.twitch.tv/s/article/managing-subscription-tiers?language=ja)                               |
 | Subscriptions On Mobile                                  | 31/10/2026, 6:19:45 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=ja)                                   |
 | About Account Suspensions Dmca Suspensions And Chat Bans | 30/10/2026, 0:45:53 pm    | [Link](https://help.twitch.tv/s/article/about-account-suspensions-dmca-suspensions-and-chat-bans?language=ja)  |
@@ -58,12 +64,6 @@
 | Rejected Payout Faq                                      | 15/10/2026, 4:08:24 am    | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=ja)                                       |
 | Playback Issue Troubleshooting                           | 15/10/2026, 4:08:00 am    | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=ja)                            |
 | Costreaming                                              | 14/10/2026, 6:41:50 am    | [Link](https://help.twitch.tv/s/article/costreaming?language=ja)                                               |
-| Hype Train Guide                                         | 13/10/2026, 11:46:52 am   | [Link](https://help.twitch.tv/s/article/hype-train-guide?language=ja)                                          |
-| Mobile App Troubleshooting                               | 10/10/2026, 4:02:44 am    | [Link](https://help.twitch.tv/s/article/mobile-app-troubleshooting?language=ja)                                |
-| About Discount Gift Subs                                 | 10/10/2026, 3:57:37 am    | [Link](https://help.twitch.tv/s/article/about-discount-gift-subs?language=ja)                                  |
-| Affiliate Onboarding Guide                               | 07/10/2026, 9:22:33 am    | [Link](https://help.twitch.tv/s/article/affiliate-onboarding-guide?language=ja)                                |
-| Partner Onboarding Guide                                 | 07/10/2026, 9:22:23 am    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=ja)                                  |
-| Managing Your Phone Number                               | 05/10/2026, 3:10:31 pm    | [Link](https://help.twitch.tv/s/article/managing-your-phone-number?language=ja)                                |
 
 
 
@@ -362,6 +362,25 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=ja)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=ja)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:58 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=ja)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
+|-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=ja)  |
+| Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=ja)           |
+| Family Center                 | 26/11/2026, 7:50:14 pm    | [Link](https://help.twitch.tv/s/article/family-center?language=ja)                  |
+| Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=ja)                   |
+| Streamer Recap                | 07/11/2026, 2:04:45 pm    | [Link](https://help.twitch.tv/s/article/streamer-recap?language=ja)                 |
+| Pinata                        | 03/11/2026, 4:43:48 am    | [Link](https://help.twitch.tv/s/article/pinata?language=ja)                         |
+| Stream From Browser           | 30/10/2026, 10:57:30 am   | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=ja)            |
+| Recaps Spotlight              | 28/10/2026, 7:00:57 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=ja)               |
+| Legendary Emotes              | 28/10/2026, 6:01:50 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=ja)               |
+| Pokemon Chat Badges           | 17/10/2026, 5:14:54 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=ja)            |
+| Drops Troubleshooting         | 17/10/2026, 5:14:41 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=ja)          |
 
 
 
