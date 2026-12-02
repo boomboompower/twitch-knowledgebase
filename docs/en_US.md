@@ -6,6 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Subscriptions On Mobile                                  | 02/12/2026, 9:22:18 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=en_US)                                   |
+| Managing And Upgrading A Gift Subscription               | 02/12/2026, 9:21:47 am    | [Link](https://help.twitch.tv/s/article/managing-and-upgrading-a-gift-subscription?language=en_US)                |
+| Gift Subs Drops                                          | 02/12/2026, 8:53:36 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=en_US)                                           |
 | Streaming From A Game Console                            | 01/12/2026, 9:26:12 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=en_US)                             |
 | Stream Together                                          | 01/12/2026, 9:24:48 am    | [Link](https://help.twitch.tv/s/article/stream-together?language=en_US)                                           |
 | Stream Together Getting Started                          | 01/12/2026, 9:24:43 am    | [Link](https://help.twitch.tv/s/article/stream-together-getting-started?language=en_US)                           |
@@ -39,7 +42,6 @@
 | Enroll Spendable Balance                                 | 31/10/2026, 6:21:52 am    | [Link](https://help.twitch.tv/s/article/enroll-spendable-balance?language=en_US)                                  |
 | Managing Subscription Tiers                              | 31/10/2026, 6:19:59 am    | [Link](https://help.twitch.tv/s/article/managing-subscription-tiers?language=en_US)                               |
 | Purchase Support Faq                                     | 31/10/2026, 6:19:52 am    | [Link](https://help.twitch.tv/s/article/purchase-support-faq?language=en_US)                                      |
-| Subscriptions On Mobile                                  | 31/10/2026, 6:19:44 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=en_US)                                   |
 | Stream From Browser                                      | 30/10/2026, 10:57:30 am   | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=en_US)                                       |
 | About Account Suspensions Dmca Suspensions And Chat Bans | 30/10/2026, 4:24:20 am    | [Link](https://help.twitch.tv/s/article/about-account-suspensions-dmca-suspensions-and-chat-bans?language=en_US)  |
 | Age Verification                                         | 30/10/2026, 4:24:15 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=en_US)                                          |
@@ -63,8 +65,6 @@
 | When Am I Getting Paid                                   | 14/10/2026, 10:12:32 am   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=en_US)                                    |
 | Rejected Payout Faq                                      | 14/10/2026, 10:11:51 am   | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=en_US)                                       |
 | Playback Issue Troubleshooting                           | 14/10/2026, 10:10:28 am   | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=en_US)                            |
-| New Device And Location Verification                     | 14/10/2026, 10:09:27 am   | [Link](https://help.twitch.tv/s/article/new-device-and-location-verification?language=en_US)                      |
-| Costreaming                                              | 14/10/2026, 6:41:48 am    | [Link](https://help.twitch.tv/s/article/costreaming?language=en_US)                                               |
 
 
 

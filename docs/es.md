@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Subscriptions On Mobile                                  | 02/12/2026, 9:22:19 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=es)                                   |
+| Managing And Upgrading A Gift Subscription               | 02/12/2026, 9:21:48 am    | [Link](https://help.twitch.tv/s/article/managing-and-upgrading-a-gift-subscription?language=es)                |
 | Streaming From A Game Console                            | 01/12/2026, 9:26:12 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=es)                             |
 | Guest Star Getting Started                               | 01/12/2026, 9:24:44 am    | [Link](https://help.twitch.tv/s/article/guest-star-getting-started?language=es)                                |
 | Managing Roles For Your Channel                          | 01/12/2026, 9:23:09 am    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=es)                           |
@@ -38,7 +40,6 @@
 | Twitch Affiliate Program Faq                             | 31/10/2026, 6:22:09 am    | [Link](https://help.twitch.tv/s/article/twitch-affiliate-program-faq?language=es)                              |
 | Enroll Spendable Balance                                 | 31/10/2026, 6:22:06 am    | [Link](https://help.twitch.tv/s/article/enroll-spendable-balance?language=es)                                  |
 | Managing Subscription Tiers                              | 31/10/2026, 6:20:00 am    | [Link](https://help.twitch.tv/s/article/managing-subscription-tiers?language=es)                               |
-| Subscriptions On Mobile                                  | 31/10/2026, 6:19:45 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=es)                                   |
 | Age Verification                                         | 31/10/2026, 0:39:02 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es)                                          |
 | About Account Suspensions Dmca Suspensions And Chat Bans | 31/10/2026, 0:38:59 am    | [Link](https://help.twitch.tv/s/article/about-account-suspensions-dmca-suspensions-and-chat-bans?language=es)  |
 | Stream From Browser                                      | 30/10/2026, 10:57:30 am   | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=es)                                       |
@@ -62,7 +63,6 @@
 | How To Use Badges                                        | 17/10/2026, 3:19:48 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es)                                         |
 | Rejected Payout Faq                                      | 15/10/2026, 4:08:28 am    | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=es)                                       |
 | Playback Issue Troubleshooting                           | 15/10/2026, 4:08:16 am    | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=es)                            |
-| Costreaming                                              | 14/10/2026, 6:41:49 am    | [Link](https://help.twitch.tv/s/article/costreaming?language=es)                                               |
 
 
 
