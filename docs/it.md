@@ -6,6 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Streamer Recap                                           | 03/12/2026, 10:22:56 am   | [Link](https://help.twitch.tv/s/article/streamer-recap?language=it)                                            |
+| Stream Summary                                           | 03/12/2026, 10:22:39 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=it)                                            |
+| Gift Subs Drops                                          | 03/12/2026, 1:00:18 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=it)                                           |
 | Subscriptions On Mobile                                  | 02/12/2026, 9:22:19 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=it)                                   |
 | Managing And Upgrading A Gift Subscription               | 02/12/2026, 9:21:48 am    | [Link](https://help.twitch.tv/s/article/managing-and-upgrading-a-gift-subscription?language=it)                |
 | Streaming From A Game Console                            | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=it)                             |
@@ -31,8 +34,6 @@
 | St Drop Ins                                              | 11/11/2026, 6:42:46 am    | [Link](https://help.twitch.tv/s/article/st-drop-ins?language=it)                                               |
 | Shared Chat                                              | 11/11/2026, 6:42:34 am    | [Link](https://help.twitch.tv/s/article/shared-chat?language=it)                                               |
 | Shared Viewership                                        | 11/11/2026, 6:42:17 am    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=it)                                         |
-| Stream Summary                                           | 10/11/2026, 6:26:24 am    | [Link](https://help.twitch.tv/s/article/stream-summary?language=it)                                            |
-| Streamer Recap                                           | 07/11/2026, 2:04:49 pm    | [Link](https://help.twitch.tv/s/article/streamer-recap?language=it)                                            |
 | Date Of Birth Changes                                    | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=it)                                     |
 | How To Contact Support                                   | 07/11/2026, 7:01:49 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=it)                                    |
 | Pinata                                                   | 03/11/2026, 4:43:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=it)                                                    |
@@ -370,6 +371,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
 |-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Gift Subs Drops               | 03/12/2026, 1:00:18 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=it)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=it)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=it)           |
 | Family Center                 | 25/11/2026, 8:29:03 pm    | [Link](https://help.twitch.tv/s/article/family-center?language=it)                  |

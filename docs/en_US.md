@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Stream Recap                                             | 03/12/2026, 10:22:55 am   | [Link](https://help.twitch.tv/s/article/stream-recap?language=en_US)                                              |
+| Stream Summary                                           | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=en_US)                                            |
 | Subscriptions On Mobile                                  | 02/12/2026, 9:22:18 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=en_US)                                   |
 | Managing And Upgrading A Gift Subscription               | 02/12/2026, 9:21:47 am    | [Link](https://help.twitch.tv/s/article/managing-and-upgrading-a-gift-subscription?language=en_US)                |
 | Gift Subs Drops                                          | 02/12/2026, 8:53:36 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=en_US)                                           |
@@ -33,7 +35,6 @@
 | St Drop Ins                                              | 11/11/2026, 6:42:45 am    | [Link](https://help.twitch.tv/s/article/st-drop-ins?language=en_US)                                               |
 | Shared Chat                                              | 11/11/2026, 6:42:32 am    | [Link](https://help.twitch.tv/s/article/shared-chat?language=en_US)                                               |
 | Shared Viewership                                        | 11/11/2026, 6:42:17 am    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=en_US)                                         |
-| Stream Summary                                           | 10/11/2026, 6:26:24 am    | [Link](https://help.twitch.tv/s/article/stream-summary?language=en_US)                                            |
 | Date Of Birth Changes                                    | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=en_US)                                     |
 | How To Contact Support                                   | 07/11/2026, 7:01:38 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=en_US)                                    |
 | Pinata                                                   | 03/11/2026, 4:43:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=en_US)                                                    |
@@ -54,7 +55,6 @@
 | How Twitch Contacts You                                  | 21/10/2026, 8:51:46 am    | [Link](https://help.twitch.tv/s/article/how-twitch-contacts-you?language=en_US)                                   |
 | How To Use Clips                                         | 21/10/2026, 7:45:42 am    | [Link](https://help.twitch.tv/s/article/how-to-use-clips?language=en_US)                                          |
 | Stories                                                  | 21/10/2026, 7:45:22 am    | [Link](https://help.twitch.tv/s/article/stories?language=en_US)                                                   |
-| Stream Recap                                             | 21/10/2026, 7:45:11 am    | [Link](https://help.twitch.tv/s/article/stream-recap?language=en_US)                                              |
 | Payout History Dashboard Guide                           | 20/10/2026, 6:33:33 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=en_US)                            |
 | Dac7 Interview                                           | 20/10/2026, 6:33:26 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=en_US)                                            |
 | Payout Details Faq                                       | 20/10/2026, 6:33:15 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=en_US)                                        |
@@ -63,8 +63,6 @@
 | How To Use Badges                                        | 17/10/2026, 3:19:41 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=en_US)                                         |
 | Sponsorship Overview                                     | 15/10/2026, 9:40:46 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=en_US)                                      |
 | When Am I Getting Paid                                   | 14/10/2026, 10:12:32 am   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=en_US)                                    |
-| Rejected Payout Faq                                      | 14/10/2026, 10:11:51 am   | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=en_US)                                       |
-| Playback Issue Troubleshooting                           | 14/10/2026, 10:10:28 am   | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=en_US)                            |
 
 
 
@@ -410,6 +408,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Gift Subs Drops               | 02/12/2026, 8:53:36 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=en_US)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:12 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=en_US)  |
 | Getting Started Vips          | 01/12/2026, 9:22:58 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=en_US)           |
 | Family Center                 | 24/11/2026, 10:03:21 am   | [Link](https://help.twitch.tv/s/article/family-center?language=en_US)                  |
