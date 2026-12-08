@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Pinata                                                   | 08/12/2026, 11:05:09 am   | [Link](https://help.twitch.tv/s/article/pinata?language=en_US)                                                    |
+| Stream From Browser                                      | 08/12/2026, 8:29:21 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=en_US)                                       |
 | Stream Recap                                             | 03/12/2026, 10:22:55 am   | [Link](https://help.twitch.tv/s/article/stream-recap?language=en_US)                                              |
 | Stream Summary                                           | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=en_US)                                            |
 | Subscriptions On Mobile                                  | 02/12/2026, 9:22:18 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=en_US)                                   |
@@ -37,13 +39,11 @@
 | Shared Viewership                                        | 11/11/2026, 6:42:17 am    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=en_US)                                         |
 | Date Of Birth Changes                                    | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=en_US)                                     |
 | How To Contact Support                                   | 07/11/2026, 7:01:38 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=en_US)                                    |
-| Pinata                                                   | 03/11/2026, 4:43:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=en_US)                                                    |
 | Joining The Affiliate Program                            | 31/10/2026, 6:22:18 am    | [Link](https://help.twitch.tv/s/article/joining-the-affiliate-program?language=en_US)                             |
 | Twitch Affiliate Program Faq                             | 31/10/2026, 6:21:59 am    | [Link](https://help.twitch.tv/s/article/twitch-affiliate-program-faq?language=en_US)                              |
 | Enroll Spendable Balance                                 | 31/10/2026, 6:21:52 am    | [Link](https://help.twitch.tv/s/article/enroll-spendable-balance?language=en_US)                                  |
 | Managing Subscription Tiers                              | 31/10/2026, 6:19:59 am    | [Link](https://help.twitch.tv/s/article/managing-subscription-tiers?language=en_US)                               |
 | Purchase Support Faq                                     | 31/10/2026, 6:19:52 am    | [Link](https://help.twitch.tv/s/article/purchase-support-faq?language=en_US)                                      |
-| Stream From Browser                                      | 30/10/2026, 10:57:30 am   | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=en_US)                                       |
 | About Account Suspensions Dmca Suspensions And Chat Bans | 30/10/2026, 4:24:20 am    | [Link](https://help.twitch.tv/s/article/about-account-suspensions-dmca-suspensions-and-chat-bans?language=en_US)  |
 | Age Verification                                         | 30/10/2026, 4:24:15 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=en_US)                                          |
 | Recaps Spotlight                                         | 28/10/2026, 7:00:56 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=en_US)                                          |
@@ -402,6 +402,16 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=en_US)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=en_US)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:58 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=en_US)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
+|-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Streaming From A Game Console | 01/12/2026, 9:26:12 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=en_US)  |
+| Getting Started Vips          | 01/12/2026, 9:22:58 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=en_US)           |
 
 
 
