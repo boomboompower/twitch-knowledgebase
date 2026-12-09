@@ -6,6 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Sponsorship Overview                                     | 09/12/2026, 5:23:57 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=zh_TW)                                      |
+| Dj Program Faq                                           | 09/12/2026, 5:23:53 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=zh_TW)                                            |
+| Annual Recap                                             | 09/12/2026, 2:03:29 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=zh_TW)                                              |
 | Pinata                                                   | 08/12/2026, 11:05:09 am   | [Link](https://help.twitch.tv/s/article/pinata?language=zh_TW)                                                    |
 | Stream From Browser                                      | 08/12/2026, 8:29:24 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=zh_TW)                                       |
 | Streamer Recap                                           | 03/12/2026, 10:22:57 am   | [Link](https://help.twitch.tv/s/article/streamer-recap?language=zh_TW)                                            |
@@ -53,7 +56,6 @@
 | How Twitch Contacts You                                  | 22/10/2026, 1:06:14 am    | [Link](https://help.twitch.tv/s/article/how-twitch-contacts-you?language=zh_TW)                                   |
 | How To Use Clips                                         | 21/10/2026, 7:45:45 am    | [Link](https://help.twitch.tv/s/article/how-to-use-clips?language=zh_TW)                                          |
 | Stories                                                  | 21/10/2026, 7:45:29 am    | [Link](https://help.twitch.tv/s/article/stories?language=zh_TW)                                                   |
-| Sponsorship Overview                                     | 20/10/2026, 10:31:43 pm   | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=zh_TW)                                      |
 | Payout History Dashboard Guide                           | 20/10/2026, 6:33:35 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=zh_TW)                            |
 | Dac7 Interview                                           | 20/10/2026, 6:33:28 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=zh_TW)                                            |
 | Payout Details Faq                                       | 20/10/2026, 6:33:16 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=zh_TW)                                        |
@@ -62,8 +64,6 @@
 | Pokemon Chat Badges                                      | 17/10/2026, 5:14:54 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=zh_TW)                                       |
 | Drops Troubleshooting                                    | 17/10/2026, 5:14:43 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=zh_TW)                                     |
 | How To Use Badges                                        | 17/10/2026, 3:19:49 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=zh_TW)                                         |
-| Rejected Payout Faq                                      | 15/10/2026, 4:08:32 am    | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=zh_TW)                                       |
-| Playback Issue Troubleshooting                           | 15/10/2026, 4:08:04 am    | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=zh_TW)                            |
 
 
 
@@ -371,6 +371,7 @@
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=zh_TW)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=zh_TW)           |
+| Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=zh_TW)                   |
 
 
 

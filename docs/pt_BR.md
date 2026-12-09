@@ -6,6 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Sponsorship Overview                                     | 09/12/2026, 5:23:57 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=pt_BR)                                      |
+| Dj Program Faq                                           | 09/12/2026, 5:23:52 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=pt_BR)                                            |
+| Annual Recap                                             | 09/12/2026, 2:03:29 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=pt_BR)                                              |
 | Pinata                                                   | 08/12/2026, 11:05:09 am   | [Link](https://help.twitch.tv/s/article/pinata?language=pt_BR)                                                    |
 | Stream From Browser                                      | 08/12/2026, 8:29:21 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=pt_BR)                                       |
 | Streamer Recap                                           | 03/12/2026, 10:22:57 am   | [Link](https://help.twitch.tv/s/article/streamer-recap?language=pt_BR)                                            |
@@ -56,14 +59,11 @@
 | Payout History Dashboard Guide                           | 20/10/2026, 6:33:33 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=pt_BR)                            |
 | Dac7 Interview                                           | 20/10/2026, 6:33:28 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=pt_BR)                                            |
 | Payout Details Faq                                       | 20/10/2026, 6:33:16 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=pt_BR)                                        |
-| Sponsorship Overview                                     | 17/10/2026, 4:31:28 pm    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=pt_BR)                                      |
 | When Am I Getting Paid                                   | 17/10/2026, 11:55:03 am   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=pt_BR)                                    |
 | New Device And Location Verification                     | 17/10/2026, 11:54:59 am   | [Link](https://help.twitch.tv/s/article/new-device-and-location-verification?language=pt_BR)                      |
 | Pokemon Chat Badges                                      | 17/10/2026, 5:14:54 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                                       |
 | Drops Troubleshooting                                    | 17/10/2026, 5:14:43 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                                     |
 | How To Use Badges                                        | 17/10/2026, 3:19:49 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=pt_BR)                                         |
-| Rejected Payout Faq                                      | 15/10/2026, 4:08:31 am    | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=pt_BR)                                       |
-| Playback Issue Troubleshooting                           | 15/10/2026, 4:08:15 am    | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=pt_BR)                            |
 
 
 
@@ -370,6 +370,7 @@
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=pt_BR)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=pt_BR)           |
+| Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=pt_BR)                   |
 
 
 

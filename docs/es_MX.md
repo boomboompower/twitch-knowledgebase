@@ -6,6 +6,10 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Germany Invoice                                          | 09/12/2026, 11:22:08 am   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es_MX)                                           |
+| Sponsorship Overview                                     | 09/12/2026, 5:23:56 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=es_MX)                                      |
+| Dj Program Faq                                           | 09/12/2026, 5:23:52 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es_MX)                                            |
+| Annual Recap                                             | 09/12/2026, 2:03:28 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=es_MX)                                              |
 | Pinata                                                   | 08/12/2026, 11:05:09 am   | [Link](https://help.twitch.tv/s/article/pinata?language=es_MX)                                                    |
 | Stream From Browser                                      | 08/12/2026, 8:29:22 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=es_MX)                                       |
 | Streamer Recap                                           | 03/12/2026, 10:22:55 am   | [Link](https://help.twitch.tv/s/article/streamer-recap?language=es_MX)                                            |
@@ -58,11 +62,8 @@
 | Pokemon Chat Badges                                      | 17/10/2026, 5:14:53 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                                       |
 | Drops Troubleshooting                                    | 17/10/2026, 5:14:42 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                                     |
 | How To Use Badges                                        | 17/10/2026, 3:19:48 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es_MX)                                         |
-| Sponsorship Overview                                     | 16/10/2026, 9:47:47 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=es_MX)                                      |
 | When Am I Getting Paid                                   | 15/10/2026, 11:18:52 am   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=es_MX)                                    |
 | New Device And Location Verification                     | 15/10/2026, 4:09:34 am    | [Link](https://help.twitch.tv/s/article/new-device-and-location-verification?language=es_MX)                      |
-| Rejected Payout Faq                                      | 15/10/2026, 4:08:27 am    | [Link](https://help.twitch.tv/s/article/rejected-payout-faq?language=es_MX)                                       |
-| Playback Issue Troubleshooting                           | 15/10/2026, 4:08:07 am    | [Link](https://help.twitch.tv/s/article/playback-issue-troubleshooting?language=es_MX)                            |
 
 
 
@@ -368,8 +369,10 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Germany Invoice               | 09/12/2026, 11:22:08 am   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es_MX)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=es_MX)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=es_MX)           |
+| Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=es_MX)                   |
 
 
 
