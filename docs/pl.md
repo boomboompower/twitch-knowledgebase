@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Partner Onboarding Guide                                 | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=pl)                                  |
+| How To Provide Feedback                                  | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=pl)                                   |
 | Stream Summary                                           | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=pl)                                            |
 | Subscriptions On Mobile                                  | 02/12/2026, 9:22:18 am    | [Link](https://help.twitch.tv/s/article/subscriptions-on-mobile?language=pl)                                   |
 | Managing And Upgrading A Gift Subscription               | 02/12/2026, 9:21:47 am    | [Link](https://help.twitch.tv/s/article/managing-and-upgrading-a-gift-subscription?language=pl)                |

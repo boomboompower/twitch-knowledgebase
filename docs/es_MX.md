@@ -6,6 +6,12 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Streamer Benefits                                        | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=es_MX)                                         |
+| Partner Onboarding Guide                                 | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=es_MX)                                  |
+| Twitch Research Surveys                                  | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=es_MX)                                   |
+| How To Provide Feedback                                  | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=es_MX)                                   |
+| Family Center                                            | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=es_MX)                                             |
+| Legendary Emotes                                         | 10/12/2026, 4:54:08 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)                                          |
 | Germany Invoice                                          | 09/12/2026, 11:22:08 am   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es_MX)                                           |
 | Sponsorship Overview                                     | 09/12/2026, 5:23:56 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=es_MX)                                      |
 | Dj Program Faq                                           | 09/12/2026, 5:23:52 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es_MX)                                            |
@@ -25,7 +31,6 @@
 | Plus Program                                             | 01/12/2026, 6:39:49 am    | [Link](https://help.twitch.tv/s/article/plus-program?language=es_MX)                                              |
 | Subpoint Vs Subcount                                     | 01/12/2026, 6:39:14 am    | [Link](https://help.twitch.tv/s/article/subpoint-vs-subcount?language=es_MX)                                      |
 | How To Subscribe                                         | 01/12/2026, 6:39:06 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=es_MX)                                          |
-| Family Center                                            | 24/11/2026, 2:01:03 pm    | [Link](https://help.twitch.tv/s/article/family-center?language=es_MX)                                             |
 | Guide To Cheering With Bits                              | 21/11/2026, 8:49:32 am    | [Link](https://help.twitch.tv/s/article/guide-to-cheering-with-bits?language=es_MX)                               |
 | Cheering For Partners Affiliates                         | 21/11/2026, 8:49:26 am    | [Link](https://help.twitch.tv/s/article/cheering-for-partners-affiliates?language=es_MX)                          |
 | Affiliate Settings Guide                                 | 21/11/2026, 8:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-settings-guide?language=es_MX)                                  |
@@ -49,7 +54,6 @@
 | Age Verification                                         | 30/10/2026, 6:21:03 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es_MX)                                          |
 | Recaps Spotlight                                         | 28/10/2026, 7:00:56 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=es_MX)                                          |
 | Content Classification Labels                            | 28/10/2026, 6:28:07 am    | [Link](https://help.twitch.tv/s/article/content-classification-labels?language=es_MX)                             |
-| Legendary Emotes                                         | 28/10/2026, 6:01:49 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)                                          |
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=es_MX)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:53 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=es_MX)                                     |
 | Subscriber Badge Guide                                   | 27/10/2026, 3:19:50 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=es_MX)                                    |
@@ -59,11 +63,6 @@
 | Payout History Dashboard Guide                           | 20/10/2026, 6:33:35 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=es_MX)                            |
 | Dac7 Interview                                           | 20/10/2026, 6:33:27 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=es_MX)                                            |
 | Payout Details Faq                                       | 20/10/2026, 6:33:16 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=es_MX)                                        |
-| Pokemon Chat Badges                                      | 17/10/2026, 5:14:53 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                                       |
-| Drops Troubleshooting                                    | 17/10/2026, 5:14:42 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                                     |
-| How To Use Badges                                        | 17/10/2026, 3:19:48 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es_MX)                                         |
-| When Am I Getting Paid                                   | 15/10/2026, 11:18:52 am   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=es_MX)                                    |
-| New Device And Location Verification                     | 15/10/2026, 4:09:34 am    | [Link](https://help.twitch.tv/s/article/new-device-and-location-verification?language=es_MX)                      |
 
 
 
@@ -369,10 +368,13 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Legendary Emotes              | 10/12/2026, 4:54:08 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)               |
 | Germany Invoice               | 09/12/2026, 11:22:08 am   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es_MX)                |
+| Stream From Browser           | 08/12/2026, 8:29:22 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=es_MX)            |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=es_MX)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=es_MX)           |
 | Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=es_MX)                   |
+| Recaps Spotlight              | 28/10/2026, 7:00:56 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=es_MX)               |
 
 
 

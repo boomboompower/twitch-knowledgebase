@@ -6,6 +6,12 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Streamer Benefits                                        | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=zh_TW)                                         |
+| Partner Onboarding Guide                                 | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=zh_TW)                                  |
+| Twitch Research Surveys                                  | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=zh_TW)                                   |
+| How To Provide Feedback                                  | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=zh_TW)                                   |
+| Family Center                                            | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=zh_TW)                                             |
+| Legendary Emotes                                         | 10/12/2026, 4:54:08 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=zh_TW)                                          |
 | Sponsorship Overview                                     | 09/12/2026, 5:23:57 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=zh_TW)                                      |
 | Dj Program Faq                                           | 09/12/2026, 5:23:53 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=zh_TW)                                            |
 | Annual Recap                                             | 09/12/2026, 2:03:29 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=zh_TW)                                              |
@@ -25,7 +31,6 @@
 | Plus Program                                             | 01/12/2026, 6:39:49 am    | [Link](https://help.twitch.tv/s/article/plus-program?language=zh_TW)                                              |
 | Subpoint Vs Subcount                                     | 01/12/2026, 6:39:09 am    | [Link](https://help.twitch.tv/s/article/subpoint-vs-subcount?language=zh_TW)                                      |
 | How To Subscribe                                         | 01/12/2026, 6:39:07 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=zh_TW)                                          |
-| Family Center                                            | 26/11/2026, 11:30:23 pm   | [Link](https://help.twitch.tv/s/article/family-center?language=zh_TW)                                             |
 | Streamer Shouts                                          | 25/11/2026, 11:06:22 pm   | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=zh_TW)                                           |
 | Guide To Cheering With Bits                              | 21/11/2026, 8:49:33 am    | [Link](https://help.twitch.tv/s/article/guide-to-cheering-with-bits?language=zh_TW)                               |
 | Cheering For Partners Affiliates                         | 21/11/2026, 8:49:25 am    | [Link](https://help.twitch.tv/s/article/cheering-for-partners-affiliates?language=zh_TW)                          |
@@ -49,7 +54,6 @@
 | Managing Subscription Tiers                              | 31/10/2026, 6:20:01 am    | [Link](https://help.twitch.tv/s/article/managing-subscription-tiers?language=zh_TW)                               |
 | Recaps Spotlight                                         | 28/10/2026, 7:00:57 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=zh_TW)                                          |
 | Content Classification Labels                            | 28/10/2026, 6:28:08 am    | [Link](https://help.twitch.tv/s/article/content-classification-labels?language=zh_TW)                             |
-| Legendary Emotes                                         | 28/10/2026, 6:01:50 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=zh_TW)                                          |
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=zh_TW)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:54 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=zh_TW)                                     |
 | Subscriber Badge Guide                                   | 27/10/2026, 3:19:50 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=zh_TW)                                    |
@@ -59,11 +63,6 @@
 | Payout History Dashboard Guide                           | 20/10/2026, 6:33:35 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=zh_TW)                            |
 | Dac7 Interview                                           | 20/10/2026, 6:33:28 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=zh_TW)                                            |
 | Payout Details Faq                                       | 20/10/2026, 6:33:16 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=zh_TW)                                        |
-| When Am I Getting Paid                                   | 19/10/2026, 10:43:21 pm   | [Link](https://help.twitch.tv/s/article/when-am-i-getting-paid?language=zh_TW)                                    |
-| New Device And Location Verification                     | 19/10/2026, 10:43:19 pm   | [Link](https://help.twitch.tv/s/article/new-device-and-location-verification?language=zh_TW)                      |
-| Pokemon Chat Badges                                      | 17/10/2026, 5:14:54 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=zh_TW)                                       |
-| Drops Troubleshooting                                    | 17/10/2026, 5:14:43 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=zh_TW)                                     |
-| How To Use Badges                                        | 17/10/2026, 3:19:49 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=zh_TW)                                         |
 
 
 
@@ -369,9 +368,12 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Stream From Browser           | 08/12/2026, 8:29:24 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=zh_TW)            |
+| Gift Subs Drops               | 02/12/2026, 8:25:57 pm    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=zh_TW)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=zh_TW)  |
 | Getting Started Vips          | 01/12/2026, 9:22:59 am    | [Link](https://help.twitch.tv/s/article/getting-started-vips?language=zh_TW)           |
 | Twitch On Tv                  | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=zh_TW)                   |
+| Recaps Spotlight              | 28/10/2026, 7:00:57 am    | [Link](https://help.twitch.tv/s/article/recaps-spotlight?language=zh_TW)               |
 
 
 
