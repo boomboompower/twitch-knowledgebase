@@ -6,12 +6,16 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)                                          |
+| Video On Demand                                          | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=fr)                                           |
+| Drops Troubleshooting                                    | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                                     |
+| Pokemon Chat Badges                                      | 11/12/2026, 5:34:52 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=fr)                                       |
+| Germany Invoice                                          | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)                                           |
 | Streamer Benefits                                        | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=fr)                                         |
 | Partner Onboarding Guide                                 | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=fr)                                  |
 | Twitch Research Surveys                                  | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=fr)                                   |
 | How To Provide Feedback                                  | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=fr)                                   |
 | Family Center                                            | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=fr)                                             |
-| Legendary Emotes                                         | 10/12/2026, 4:54:07 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)                                          |
 | Sponsorship Overview                                     | 09/12/2026, 5:23:57 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=fr)                                      |
 | Dj Program Faq                                           | 09/12/2026, 5:23:52 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                                            |
 | Annual Recap                                             | 09/12/2026, 2:03:27 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=fr)                                              |
@@ -59,10 +63,6 @@
 | Subscriber Badge Guide                                   | 27/10/2026, 3:19:50 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=fr)                                    |
 | How Twitch Contacts You                                  | 23/10/2026, 1:26:33 am    | [Link](https://help.twitch.tv/s/article/how-twitch-contacts-you?language=fr)                                   |
 | How To Use Clips                                         | 21/10/2026, 7:45:45 am    | [Link](https://help.twitch.tv/s/article/how-to-use-clips?language=fr)                                          |
-| Stories                                                  | 21/10/2026, 7:45:29 am    | [Link](https://help.twitch.tv/s/article/stories?language=fr)                                                   |
-| Payout History Dashboard Guide                           | 20/10/2026, 6:33:35 am    | [Link](https://help.twitch.tv/s/article/payout-history-dashboard-guide?language=fr)                            |
-| Dac7 Interview                                           | 20/10/2026, 6:33:27 am    | [Link](https://help.twitch.tv/s/article/dac7-interview?language=fr)                                            |
-| Payout Details Faq                                       | 20/10/2026, 6:33:16 am    | [Link](https://help.twitch.tv/s/article/payout-details-faq?language=fr)                                        |
 
 
 
@@ -370,6 +370,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
 |-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Germany Invoice               | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)                |
 | Legendary Emotes              | 10/12/2026, 4:54:07 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)               |
 | Stream From Browser           | 08/12/2026, 8:29:22 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=fr)            |
 | Gift Subs Drops               | 03/12/2026, 0:51:52 am    | [Link](https://help.twitch.tv/s/article/gift-subs-drops?language=fr)                |
