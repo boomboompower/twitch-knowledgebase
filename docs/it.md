@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Reactions                                                | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=it)                                                 |
+| Music Options For Streamers                              | 12/12/2026, 9:01:55 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=it)                               |
 | Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=it)                                          |
 | Video On Demand                                          | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=it)                                           |
 | Drops Troubleshooting                                    | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=it)                                     |
@@ -61,8 +63,6 @@
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=it)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:53 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=it)                                     |
 | Subscriber Badge Guide                                   | 27/10/2026, 3:19:49 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=it)                                    |
-| How Twitch Contacts You                                  | 22/10/2026, 7:24:53 pm    | [Link](https://help.twitch.tv/s/article/how-twitch-contacts-you?language=it)                                   |
-| How To Use Clips                                         | 21/10/2026, 7:45:45 am    | [Link](https://help.twitch.tv/s/article/how-to-use-clips?language=it)                                          |
 
 
 
