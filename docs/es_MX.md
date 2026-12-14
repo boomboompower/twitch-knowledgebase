@@ -6,9 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Music Options For Streamers                              | 14/12/2026, 8:18:23 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=es_MX)                               |
 | Pinata                                                   | 13/12/2026, 5:26:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=es_MX)                                                    |
 | Reactions                                                | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es_MX)                                                 |
-| Music Options For Streamers                              | 12/12/2026, 9:01:55 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=es_MX)                               |
 | Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)                                          |
 | Video On Demand                                          | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=es_MX)                                           |
 | Drops Troubleshooting                                    | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                                     |

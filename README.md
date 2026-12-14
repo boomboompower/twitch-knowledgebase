@@ -15,23 +15,23 @@ off the automatically generated sitemaps provided by twitch. Articles are separa
 | Czech                         | 03/12/2026, 10:22:40 am   | 18 article(s)  | [View](docs/cs.md)     |
 | Danish                        | 03/12/2026, 10:22:40 am   | 25 article(s)  | [View](docs/da.md)     |
 | Dutch (Netherlands)           | 03/12/2026, 10:22:40 am   | 31 article(s)  | [View](docs/nl_NL.md)  |
-| English (United States)       | 12/12/2026, 10:50:58 am   | 357 article(s) | [View](docs/en_US.md)  |
+| English (United States)       | 12/12/2026, 10:50:58 am   | 358 article(s) | [View](docs/en_US.md)  |
 | Finnish                       | 03/12/2026, 10:22:40 am   | 23 article(s)  | [View](docs/fi.md)     |
 | French                        | 12/12/2026, 10:50:59 am   | 309 article(s) | [View](docs/fr.md)     |
-| German                        | 12/12/2026, 7:36:38 pm    | 310 article(s) | [View](docs/de.md)     |
+| German                        | 12/12/2026, 7:36:38 pm    | 311 article(s) | [View](docs/de.md)     |
 | Greek                         | 21/11/2026, 8:49:31 am    | 6 article(s)   | [View](docs/el.md)     |
 | Hungarian                     | 03/12/2026, 10:22:40 am   | 17 article(s)  | [View](docs/hu.md)     |
 | Italian                       | 13/12/2026, 4:37:57 am    | 308 article(s) | [View](docs/it.md)     |
 | Japanese                      | 12/12/2026, 10:51:00 am   | 308 article(s) | [View](docs/ja.md)     |
 | Norwegian                     | 03/12/2026, 10:22:40 am   | 25 article(s)  | [View](docs/no.md)     |
 | Polish                        | 12/12/2026, 9:01:55 am    | 167 article(s) | [View](docs/pl.md)     |
-| Portuguese (Brazil)           | 12/12/2026, 10:51:00 am   | 306 article(s) | [View](docs/pt_BR.md)  |
+| Portuguese (Brazil)           | 14/12/2026, 8:52:52 am    | 306 article(s) | [View](docs/pt_BR.md)  |
 | Portuguese (Portugal)         | 03/12/2026, 10:22:40 am   | 37 article(s)  | [View](docs/pt_PT.md)  |
 | Romanian                      | 11/11/2026, 6:42:59 am    | 2 article(s)   | [View](docs/ro.md)     |
-| Russian                       | 12/12/2026, 9:01:55 am    | 169 article(s) | [View](docs/ru.md)     |
+| Russian                       | 12/12/2026, 9:01:55 am    | 168 article(s) | [View](docs/ru.md)     |
 | Slovak                        | 11/11/2026, 6:42:59 am    | 2 article(s)   | [View](docs/sk.md)     |
-| Spanish                       | 12/12/2026, 10:50:59 am   | 308 article(s) | [View](docs/es.md)     |
-| Spanish (Mexico)              | 13/12/2026, 5:26:47 am    | 306 article(s) | [View](docs/es_MX.md)  |
+| Spanish                       | 12/12/2026, 10:50:59 am   | 309 article(s) | [View](docs/es.md)     |
+| Spanish (Mexico)              | 14/12/2026, 8:18:23 am    | 306 article(s) | [View](docs/es_MX.md)  |
 | Swedish                       | 03/12/2026, 10:22:40 am   | 22 article(s)  | [View](docs/sv.md)     |
 | Thai                          | 12/12/2026, 9:01:55 am    | 164 article(s) | [View](docs/th.md)     |
 | Turkish                       | 12/12/2026, 9:01:55 am    | 167 article(s) | [View](docs/tr.md)     |
