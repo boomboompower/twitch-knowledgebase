@@ -6,8 +6,9 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                           |
 |----------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------|
+| Bonus Round                                              | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=ja)                                               |
+| Music Options For Streamers                              | 14/12/2026, 7:31:58 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=ja)                               |
 | Reactions                                                | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=ja)                                                 |
-| Music Options For Streamers                              | 12/12/2026, 9:01:55 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=ja)                               |
 | Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=ja)                                          |
 | Video On Demand                                          | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=ja)                                           |
 | Drops Troubleshooting                                    | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=ja)                                     |
@@ -63,7 +64,6 @@
 | Content Classification Labels                            | 28/10/2026, 6:28:08 am    | [Link](https://help.twitch.tv/s/article/content-classification-labels?language=ja)                             |
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=ja)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:53 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=ja)                                     |
-| Subscriber Badge Guide                                   | 27/10/2026, 3:19:50 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=ja)                                    |
 
 
 
@@ -362,6 +362,15 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=ja)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:24 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=ja)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:58 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=ja)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name            | Last Updated (dd/mm/yyyy) | Link                                                                  |
+|-----------------|---------------------------|-----------------------------------------------------------------------|
+| Germany Invoice | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)  |
 
 
 

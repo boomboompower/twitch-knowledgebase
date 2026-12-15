@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Bonus Round                                              | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=zh_TW)                                               |
+| Pinata                                                   | 14/12/2026, 7:41:47 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=zh_TW)                                                    |
 | Music Options For Streamers                              | 12/12/2026, 6:31:47 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=zh_TW)                               |
 | Reactions                                                | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=zh_TW)                                                 |
 | Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=zh_TW)                                          |
@@ -21,7 +23,6 @@
 | Sponsorship Overview                                     | 09/12/2026, 5:23:57 am    | [Link](https://help.twitch.tv/s/article/sponsorship-overview?language=zh_TW)                                      |
 | Dj Program Faq                                           | 09/12/2026, 5:23:53 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=zh_TW)                                            |
 | Annual Recap                                             | 09/12/2026, 2:03:29 am    | [Link](https://help.twitch.tv/s/article/annual-recap?language=zh_TW)                                              |
-| Pinata                                                   | 08/12/2026, 11:05:09 am   | [Link](https://help.twitch.tv/s/article/pinata?language=zh_TW)                                                    |
 | Stream From Browser                                      | 08/12/2026, 8:29:24 am    | [Link](https://help.twitch.tv/s/article/stream-from-browser?language=zh_TW)                                       |
 | Streamer Recap                                           | 03/12/2026, 10:22:57 am   | [Link](https://help.twitch.tv/s/article/streamer-recap?language=zh_TW)                                            |
 | Stream Summary                                           | 03/12/2026, 10:22:41 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=zh_TW)                                            |
@@ -62,7 +63,6 @@
 | Content Classification Labels                            | 28/10/2026, 6:28:08 am    | [Link](https://help.twitch.tv/s/article/content-classification-labels?language=zh_TW)                             |
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=zh_TW)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:54 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=zh_TW)                                     |
-| Subscriber Badge Guide                                   | 27/10/2026, 3:19:50 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=zh_TW)                                    |
 
 
 
@@ -362,6 +362,15 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:23 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=zh_TW)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:23 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=zh_TW)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:56 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=zh_TW)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name            | Last Updated (dd/mm/yyyy) | Link                                                                     |
+|-----------------|---------------------------|--------------------------------------------------------------------------|
+| Germany Invoice | 11/12/2026, 0:08:28 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=zh_TW)  |
 
 
 

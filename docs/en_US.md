@@ -6,6 +6,8 @@
 
 | Name                                                     | Last Updated (dd/mm/yyyy) | Link                                                                                                              |
 |----------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Bonus Round                                              | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=en_US)                                               |
+| Ukraine Tax Withholding                                  | 15/12/2026, 8:51:16 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=en_US)                                   |
 | Reactions                                                | 12/12/2026, 10:50:58 am   | [Link](https://help.twitch.tv/s/article/reactions?language=en_US)                                                 |
 | Music Options For Streamers                              | 12/12/2026, 9:01:55 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=en_US)                               |
 | Legendary Emotes                                         | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=en_US)                                          |
@@ -65,7 +67,6 @@
 | Content Classification Labels                            | 28/10/2026, 6:28:04 am    | [Link](https://help.twitch.tv/s/article/content-classification-labels?language=en_US)                             |
 | Affiliate Or Partner Anniversary Settings                | 27/10/2026, 3:49:19 am    | [Link](https://help.twitch.tv/s/article/affiliate-or-partner-anniversary-settings?language=en_US)                 |
 | Creator Badge Rewards                                    | 27/10/2026, 3:19:52 am    | [Link](https://help.twitch.tv/s/article/creator-badge-rewards?language=en_US)                                     |
-| Subscriber Badge Guide                                   | 27/10/2026, 3:19:49 am    | [Link](https://help.twitch.tv/s/article/subscriber-badge-guide?language=en_US)                                    |
 
 
 
@@ -409,9 +410,11 @@
 ## Article-weekly
 > [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
 
-| Name            | Last Updated (dd/mm/yyyy) | Link                                                                     |
-|-----------------|---------------------------|--------------------------------------------------------------------------|
-| Germany Invoice | 09/12/2026, 7:32:00 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=en_US)  |
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
+|-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Ukraine Tax Withholding       | 15/12/2026, 8:51:16 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=en_US)        |
+| Germany Invoice               | 09/12/2026, 7:32:00 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=en_US)                |
+| Streaming From A Game Console | 01/12/2026, 9:26:12 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=en_US)  |
 
 
 
