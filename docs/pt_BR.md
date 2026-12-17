@@ -6,6 +6,13 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=pt_BR)                                    |
+| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=pt_BR)                             |
+| Drops Troubleshooting                      | 17/12/2026, 6:56:00 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                       |
+| Pokemon Chat Badges                        | 17/12/2026, 6:55:59 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                         |
+| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
+| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=pt_BR)                         |
+| How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=pt_BR)                       |
 | Signing Up Logging In Social Accounts      | 16/12/2026, 11:23:27 am   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=pt_BR)       |
 | Twitch Account Settings                    | 16/12/2026, 11:23:17 am   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=pt_BR)                     |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=pt_BR)                              |
@@ -23,8 +30,6 @@
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=pt_BR)                                   |
 | Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=pt_BR)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=pt_BR)                             |
-| Drops Troubleshooting                      | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                       |
-| Pokemon Chat Badges                        | 11/12/2026, 5:34:52 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                         |
 | Germany Invoice                            | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)                             |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=pt_BR)                           |
 | Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=pt_BR)                    |
@@ -51,18 +56,13 @@
 | Cheering For Partners Affiliates           | 21/11/2026, 8:49:26 am    | [Link](https://help.twitch.tv/s/article/cheering-for-partners-affiliates?language=pt_BR)            |
 | Affiliate Settings Guide                   | 21/11/2026, 8:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-settings-guide?language=pt_BR)                    |
 | Partner Settings Guide                     | 21/11/2026, 8:49:12 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=pt_BR)                      |
-| Streamer Shouts                            | 20/11/2026, 5:42:32 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=pt_BR)                             |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:40 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=pt_BR)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=pt_BR)                                |
-| Experiments                                | 14/11/2026, 3:01:03 am    | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
 | Chat Commands                              | 12/11/2026, 5:53:02 pm    | [Link](https://help.twitch.tv/s/article/chat-commands?language=pt_BR)                               |
 | St Drop Ins                                | 12/11/2026, 5:12:25 pm    | [Link](https://help.twitch.tv/s/article/st-drop-ins?language=pt_BR)                                 |
 | Shared Chat                                | 12/11/2026, 4:51:14 pm    | [Link](https://help.twitch.tv/s/article/shared-chat?language=pt_BR)                                 |
 | Shared Hype Train                          | 12/11/2026, 0:23:15 pm    | [Link](https://help.twitch.tv/s/article/shared-hype-train?language=pt_BR)                           |
 | Shared Viewership                          | 12/11/2026, 0:23:11 pm    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=pt_BR)                           |
-| Date Of Birth Changes                      | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=pt_BR)                       |
-| How To Contact Support                     | 07/11/2026, 7:01:50 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=pt_BR)                      |
-| Joining The Affiliate Program              | 31/10/2026, 6:22:18 am    | [Link](https://help.twitch.tv/s/article/joining-the-affiliate-program?language=pt_BR)               |
 
 
 

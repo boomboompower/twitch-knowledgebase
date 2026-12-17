@@ -6,6 +6,11 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=ja)                                    |
+| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=ja)                             |
+| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                 |
+| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=ja)                         |
+| How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=ja)                       |
 | Signing Up Logging In Social Accounts      | 16/12/2026, 11:23:27 am   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=ja)       |
 | Twitch Account Settings                    | 16/12/2026, 11:23:17 am   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=ja)                     |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=ja)                              |
@@ -48,22 +53,17 @@
 | Subpoint Vs Subcount                       | 01/12/2026, 6:39:15 am    | [Link](https://help.twitch.tv/s/article/subpoint-vs-subcount?language=ja)                        |
 | How To Subscribe                           | 01/12/2026, 6:39:07 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=ja)                            |
 | Stream Together Troubleshooting Guide      | 26/11/2026, 7:53:20 pm    | [Link](https://help.twitch.tv/s/article/stream-together-troubleshooting-guide?language=ja)       |
-| Streamer Shouts                            | 24/11/2026, 3:12:23 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=ja)                             |
 | Guide To Cheering With Bits                | 21/11/2026, 8:49:33 am    | [Link](https://help.twitch.tv/s/article/guide-to-cheering-with-bits?language=ja)                 |
 | Cheering For Partners Affiliates           | 21/11/2026, 8:49:26 am    | [Link](https://help.twitch.tv/s/article/cheering-for-partners-affiliates?language=ja)            |
 | Affiliate Settings Guide                   | 21/11/2026, 8:49:20 am    | [Link](https://help.twitch.tv/s/article/affiliate-settings-guide?language=ja)                    |
 | Partner Settings Guide                     | 21/11/2026, 8:49:12 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=ja)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=ja)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=ja)                                |
-| Experiments                                | 14/11/2026, 3:01:01 am    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                 |
 | Shared Viewership                          | 13/11/2026, 11:48:24 am   | [Link](https://help.twitch.tv/s/article/shared-viewership?language=ja)                           |
 | Chat Commands                              | 13/11/2026, 11:48:13 am   | [Link](https://help.twitch.tv/s/article/chat-commands?language=ja)                               |
 | St Drop Ins                                | 13/11/2026, 11:48:09 am   | [Link](https://help.twitch.tv/s/article/st-drop-ins?language=ja)                                 |
 | Shared Hype Train                          | 12/11/2026, 3:23:23 pm    | [Link](https://help.twitch.tv/s/article/shared-hype-train?language=ja)                           |
 | Shared Chat                                | 12/11/2026, 3:23:23 pm    | [Link](https://help.twitch.tv/s/article/shared-chat?language=ja)                                 |
-| Date Of Birth Changes                      | 07/11/2026, 1:21:16 pm    | [Link](https://help.twitch.tv/s/article/date-of-birth-changes?language=ja)                       |
-| How To Contact Support                     | 07/11/2026, 7:01:50 am    | [Link](https://help.twitch.tv/s/article/how-to-contact-support?language=ja)                      |
-| Joining The Affiliate Program              | 31/10/2026, 6:22:21 am    | [Link](https://help.twitch.tv/s/article/joining-the-affiliate-program?language=ja)               |
 
 
 
