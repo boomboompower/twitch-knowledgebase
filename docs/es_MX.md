@@ -6,6 +6,8 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Drops Troubleshooting                      | 17/12/2026, 9:33:33 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                       |
+| Pokemon Chat Badges                        | 17/12/2026, 9:33:29 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                         |
 | Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=es_MX)                                    |
 | Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es_MX)                             |
 | Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=es_MX)                                 |
@@ -28,8 +30,6 @@
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es_MX)                                   |
 | Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=es_MX)                             |
-| Drops Troubleshooting                      | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                       |
-| Pokemon Chat Badges                        | 11/12/2026, 5:34:52 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                         |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=es_MX)                           |
 | Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=es_MX)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=es_MX)                     |
