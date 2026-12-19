@@ -6,20 +6,22 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Drops Troubleshooting                      | 19/12/2026, 2:12:57 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es)                       |
+| Pokemon Chat Badges                        | 19/12/2026, 2:12:53 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es)                         |
+| About Bans Blocking And Suspensions        | 18/12/2026, 9:01:43 pm    | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=es)         |
+| Why Cant I Chat                            | 18/12/2026, 9:01:43 pm    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=es)                             |
+| Creating An Account With Twitch            | 18/12/2026, 6:10:49 pm    | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=es)             |
+| Signing Up Logging In Social Accounts      | 18/12/2026, 6:10:45 pm    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=es)       |
+| Twitch Account Settings                    | 18/12/2026, 6:10:40 pm    | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=es)                     |
 | Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=es)                                    |
 | Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es)                             |
 | Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=es)                                 |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=es)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=es)                       |
-| Signing Up Logging In Social Accounts      | 16/12/2026, 11:23:27 am   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=es)       |
-| Twitch Account Settings                    | 16/12/2026, 11:23:17 am   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=es)                     |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es)                              |
 | Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=es)                    |
 | How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es)                           |
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=es)             |
-| Why Cant I Chat                            | 16/12/2026, 11:18:59 am   | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=es)                             |
-| About Bans Blocking And Suspensions        | 16/12/2026, 11:18:50 am   | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=es)         |
-| Creating An Account With Twitch            | 16/12/2026, 11:18:21 am   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=es)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=es)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es)                            |
 | Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=es)                                 |
@@ -27,8 +29,6 @@
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es)                                   |
 | Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=es)                             |
-| Drops Troubleshooting                      | 11/12/2026, 5:35:07 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es)                       |
-| Pokemon Chat Badges                        | 11/12/2026, 5:34:52 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es)                         |
 | Pinata                                     | 10/12/2026, 9:53:08 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=es)                                      |
 | Germany Invoice                            | 10/12/2026, 6:29:22 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es)                             |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=es)                           |
