@@ -6,6 +6,10 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Experiments                                | 21/12/2026, 10:12:32 am   | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
+| Legendary Emotes                           | 21/12/2026, 10:00:15 am   | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=pt_BR)                            |
+| Digital Services Act Ads                   | 21/12/2026, 9:54:52 am    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=pt_BR)                    |
+| Dj Program Faq                             | 20/12/2026, 4:49:23 pm    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=pt_BR)                              |
 | Stream Manager                             | 19/12/2026, 6:38:18 pm    | [Link](https://help.twitch.tv/s/article/stream-manager?language=pt_BR)                              |
 | Mod View                                   | 19/12/2026, 5:18:29 pm    | [Link](https://help.twitch.tv/s/article/mod-view?language=pt_BR)                                    |
 | Streamer Shouts                            | 19/12/2026, 3:25:19 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=pt_BR)                             |
@@ -16,10 +20,8 @@
 | Signing Up Logging In Social Accounts      | 18/12/2026, 9:07:49 am    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=pt_BR)       |
 | Drops Troubleshooting                      | 17/12/2026, 6:56:00 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                       |
 | Pokemon Chat Badges                        | 17/12/2026, 6:55:59 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                         |
-| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=pt_BR)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=pt_BR)                       |
-| Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=pt_BR)                              |
 | Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=pt_BR)                    |
 | How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=pt_BR)                           |
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=pt_BR)             |
@@ -29,7 +31,6 @@
 | Music Options For Streamers                | 14/12/2026, 8:52:52 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=pt_BR)                 |
 | Pinata                                     | 14/12/2026, 5:12:08 am    | [Link](https://help.twitch.tv/s/article/pinata?language=pt_BR)                                      |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=pt_BR)                                   |
-| Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=pt_BR)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=pt_BR)                             |
 | Germany Invoice                            | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)                             |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=pt_BR)                           |
@@ -363,6 +364,15 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:22 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=pt_BR)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:22 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=pt_BR)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:56 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=pt_BR)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name            | Last Updated (dd/mm/yyyy) | Link                                                                     |
+|-----------------|---------------------------|--------------------------------------------------------------------------|
+| Germany Invoice | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)  |
 
 
 

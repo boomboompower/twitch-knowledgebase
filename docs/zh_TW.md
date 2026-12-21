@@ -6,29 +6,31 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Signing Up Logging In Social Accounts      | 20/12/2026, 11:30:57 pm   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=zh_TW)       |
+| Twitch Account Settings                    | 20/12/2026, 11:30:54 pm   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=zh_TW)                     |
+| Creating An Account With Twitch            | 20/12/2026, 11:30:54 pm   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=zh_TW)             |
+| Mod View                                   | 20/12/2026, 5:50:13 pm    | [Link](https://help.twitch.tv/s/article/mod-view?language=zh_TW)                                    |
+| Stream Manager                             | 20/12/2026, 5:50:13 pm    | [Link](https://help.twitch.tv/s/article/stream-manager?language=zh_TW)                              |
+| Streamer Shouts                            | 20/12/2026, 3:39:18 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=zh_TW)                             |
+| Legendary Emotes                           | 20/12/2026, 1:20:28 pm    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=zh_TW)                            |
+| Experiments                                | 20/12/2026, 1:20:22 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=zh_TW)                                 |
+| Digital Services Act Ads                   | 20/12/2026, 1:20:17 pm    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=zh_TW)                    |
 | About Bans Blocking And Suspensions        | 18/12/2026, 9:48:17 pm    | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=zh_TW)         |
 | Why Cant I Chat                            | 18/12/2026, 1:40:33 pm    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=zh_TW)                             |
-| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=zh_TW)                                    |
-| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=zh_TW)                             |
 | Drops Troubleshooting                      | 17/12/2026, 2:06:20 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=zh_TW)                       |
 | Pokemon Chat Badges                        | 17/12/2026, 2:06:18 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=zh_TW)                         |
-| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=zh_TW)                                 |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=zh_TW)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=zh_TW)                       |
-| Signing Up Logging In Social Accounts      | 16/12/2026, 11:23:27 am   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=zh_TW)       |
-| Twitch Account Settings                    | 16/12/2026, 11:23:17 am   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=zh_TW)                     |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=zh_TW)                              |
 | Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=zh_TW)                    |
 | How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=zh_TW)                           |
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=zh_TW)             |
-| Creating An Account With Twitch            | 16/12/2026, 11:18:21 am   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=zh_TW)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=zh_TW)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=zh_TW)                            |
 | Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=zh_TW)                                 |
 | Pinata                                     | 14/12/2026, 7:41:47 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=zh_TW)                                      |
 | Music Options For Streamers                | 12/12/2026, 6:31:47 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=zh_TW)                 |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=zh_TW)                                   |
-| Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=zh_TW)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=zh_TW)                             |
 | Germany Invoice                            | 11/12/2026, 0:08:28 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=zh_TW)                             |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=zh_TW)                           |
@@ -363,6 +365,15 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:23 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=zh_TW)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:23 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=zh_TW)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:56 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=zh_TW)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name            | Last Updated (dd/mm/yyyy) | Link                                                                     |
+|-----------------|---------------------------|--------------------------------------------------------------------------|
+| Germany Invoice | 11/12/2026, 0:08:28 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=zh_TW)  |
 
 
 
