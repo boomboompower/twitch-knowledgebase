@@ -6,6 +6,9 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Experiments                                | 21/12/2026, 7:28:48 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=fr)                                 |
+| Legendary Emotes                           | 21/12/2026, 6:55:26 pm    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)                            |
+| Digital Services Act Ads                   | 21/12/2026, 6:46:13 pm    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=fr)                    |
 | About Bans Blocking And Suspensions        | 18/12/2026, 10:02:00 pm   | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=fr)         |
 | Why Cant I Chat                            | 18/12/2026, 10:02:00 pm   | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=fr)                             |
 | Twitch Account Settings                    | 18/12/2026, 9:57:56 pm    | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=fr)                     |
@@ -15,7 +18,6 @@
 | Drops Troubleshooting                      | 18/12/2026, 5:02:27 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                       |
 | Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=fr)                                    |
 | Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=fr)                             |
-| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=fr)                                 |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=fr)                       |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                              |
@@ -28,7 +30,6 @@
 | Music Options For Streamers                | 14/12/2026, 6:40:55 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=fr)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=fr)                                   |
 | Pinata                                     | 12/12/2026, 5:14:39 am    | [Link](https://help.twitch.tv/s/article/pinata?language=fr)                                      |
-| Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=fr)                             |
 | Germany Invoice                            | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)                             |
 | Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=fr)                           |
@@ -370,9 +371,10 @@
 ## Article-weekly
 > [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
 
-| Name            | Last Updated (dd/mm/yyyy) | Link                                                                  |
-|-----------------|---------------------------|-----------------------------------------------------------------------|
-| Germany Invoice | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)  |
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
+|-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Germany Invoice               | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)                |
+| Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=fr)  |
 
 
 

@@ -6,6 +6,17 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Experiments                                | 21/12/2026, 6:39:37 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                 |
+| Digital Services Act Ads                   | 21/12/2026, 6:32:30 pm    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=ja)                    |
+| Legendary Emotes                           | 21/12/2026, 6:27:06 pm    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=ja)                            |
+| Dj Program Faq                             | 21/12/2026, 3:08:48 pm    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=ja)                              |
+| How To Use Badges                          | 21/12/2026, 3:02:21 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=ja)                           |
+| Managing Roles For Your Channel            | 21/12/2026, 3:02:17 pm    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=ja)             |
+| Artist Badge Attribution                   | 21/12/2026, 3:02:15 pm    | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=ja)                    |
+| Ukraine Tax Withholding                    | 21/12/2026, 1:23:42 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=ja)                     |
+| Stream Manager                             | 21/12/2026, 0:42:07 pm    | [Link](https://help.twitch.tv/s/article/stream-manager?language=ja)                              |
+| Mod View                                   | 21/12/2026, 0:41:48 pm    | [Link](https://help.twitch.tv/s/article/mod-view?language=ja)                                    |
+| Streamer Shouts                            | 21/12/2026, 0:35:09 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=ja)                             |
 | Pokemon Chat Badges                        | 18/12/2026, 8:39:14 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=ja)                         |
 | Drops Troubleshooting                      | 18/12/2026, 8:39:00 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=ja)                       |
 | Twitch Account Settings                    | 18/12/2026, 8:22:20 pm    | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=ja)                     |
@@ -13,21 +24,13 @@
 | Signing Up Logging In Social Accounts      | 18/12/2026, 8:21:36 pm    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=ja)       |
 | Why Cant I Chat                            | 18/12/2026, 8:18:08 pm    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=ja)                             |
 | About Bans Blocking And Suspensions        | 18/12/2026, 8:18:05 pm    | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=ja)         |
-| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=ja)                                    |
-| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=ja)                             |
-| Experiments                                | 16/12/2026, 0:59:57 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                 |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=ja)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=ja)                       |
-| Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=ja)                              |
-| Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=ja)                    |
-| How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=ja)                           |
-| Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=ja)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=ja)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=ja)                            |
 | Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=ja)                                 |
 | Music Options For Streamers                | 14/12/2026, 7:31:58 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=ja)                 |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=ja)                                   |
-| Legendary Emotes                           | 11/12/2026, 8:40:59 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=ja)                            |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=ja)                             |
 | Pinata                                     | 10/12/2026, 11:45:32 pm   | [Link](https://help.twitch.tv/s/article/pinata?language=ja)                                      |
 | Germany Invoice                            | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)                             |
@@ -370,9 +373,11 @@
 ## Article-weekly
 > [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
 
-| Name            | Last Updated (dd/mm/yyyy) | Link                                                                  |
-|-----------------|---------------------------|-----------------------------------------------------------------------|
-| Germany Invoice | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)  |
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
+|-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Ukraine Tax Withholding       | 21/12/2026, 1:23:42 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=ja)        |
+| Germany Invoice               | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)                |
+| Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=ja)  |
 
 
 

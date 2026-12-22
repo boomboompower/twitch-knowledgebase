@@ -6,6 +6,9 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Mod View                                   | 21/12/2026, 11:57:26 pm   | [Link](https://help.twitch.tv/s/article/mod-view?language=it)                                    |
+| Stream Manager                             | 21/12/2026, 11:56:56 pm   | [Link](https://help.twitch.tv/s/article/stream-manager?language=it)                              |
+| Streamer Shouts                            | 21/12/2026, 11:46:04 pm   | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=it)                             |
 | Experiments                                | 21/12/2026, 9:26:57 am    | [Link](https://help.twitch.tv/s/article/experiments?language=it)                                 |
 | Digital Services Act Ads                   | 21/12/2026, 9:22:02 am    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=it)                    |
 | Legendary Emotes                           | 19/12/2026, 10:03:15 pm   | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=it)                            |
@@ -16,8 +19,6 @@
 | Why Cant I Chat                            | 19/12/2026, 1:50:53 am    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=it)                             |
 | Pokemon Chat Badges                        | 18/12/2026, 9:55:13 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=it)                         |
 | Drops Troubleshooting                      | 18/12/2026, 9:55:10 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=it)                       |
-| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=it)                                    |
-| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=it)                             |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=it)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=it)                       |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=it)                              |
@@ -60,7 +61,6 @@
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=it)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=it)                                |
 | Chat Commands                              | 11/11/2026, 6:43:01 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=it)                               |
-| Shared Hype Train                          | 11/11/2026, 6:42:53 am    | [Link](https://help.twitch.tv/s/article/shared-hype-train?language=it)                           |
 
 
 
@@ -368,9 +368,10 @@
 ## Article-weekly
 > [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
 
-| Name            | Last Updated (dd/mm/yyyy) | Link                                                                  |
-|-----------------|---------------------------|-----------------------------------------------------------------------|
-| Germany Invoice | 10/12/2026, 9:15:54 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=it)  |
+| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
+|-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Germany Invoice               | 10/12/2026, 9:15:54 am    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=it)                |
+| Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=it)  |
 
 
 
