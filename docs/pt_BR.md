@@ -6,6 +6,8 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Power Ups                                  | 23/12/2026, 0:01:32 pm    | [Link](https://help.twitch.tv/s/article/power-ups?language=pt_BR)                                   |
+| Stream Power Ups                           | 23/12/2026, 0:01:27 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=pt_BR)                            |
 | Experiments                                | 21/12/2026, 10:12:32 am   | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
 | Legendary Emotes                           | 21/12/2026, 10:00:15 am   | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=pt_BR)                            |
 | Digital Services Act Ads                   | 21/12/2026, 9:54:52 am    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=pt_BR)                    |
@@ -25,7 +27,6 @@
 | Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=pt_BR)                    |
 | How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=pt_BR)                           |
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=pt_BR)             |
-| Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=pt_BR)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=pt_BR)                            |
 | Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=pt_BR)                                 |
 | Music Options For Streamers                | 14/12/2026, 8:52:52 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=pt_BR)                 |
@@ -372,6 +373,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Stream Power Ups              | 23/12/2026, 0:01:27 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=pt_BR)               |
 | Germany Invoice               | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=pt_BR)  |
 

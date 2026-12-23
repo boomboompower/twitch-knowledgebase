@@ -10,7 +10,6 @@
 | Stream Summary              | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=pt_PT)               |
 | How To Subscribe            | 01/12/2026, 6:39:06 am    | [Link](https://help.twitch.tv/s/article/how-to-subscribe?language=pt_PT)             |
 | Guide To Cheering With Bits | 21/11/2026, 8:49:31 am    | [Link](https://help.twitch.tv/s/article/guide-to-cheering-with-bits?language=pt_PT)  |
-| Chat Commands               | 11/11/2026, 6:42:59 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=pt_PT)                |
 
 
 

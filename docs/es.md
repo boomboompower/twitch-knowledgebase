@@ -6,6 +6,9 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Streamer Shouts                            | 23/12/2026, 0:26:39 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es)                             |
+| Stream Manager                             | 23/12/2026, 0:25:58 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=es)                              |
+| Mod View                                   | 23/12/2026, 0:25:44 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=es)                                    |
 | Experiments                                | 22/12/2026, 1:50:28 am    | [Link](https://help.twitch.tv/s/article/experiments?language=es)                                 |
 | Digital Services Act Ads                   | 22/12/2026, 0:34:12 am    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=es)                    |
 | Legendary Emotes                           | 22/12/2026, 0:21:31 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es)                            |
@@ -16,8 +19,6 @@
 | Creating An Account With Twitch            | 18/12/2026, 6:10:49 pm    | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=es)             |
 | Signing Up Logging In Social Accounts      | 18/12/2026, 6:10:45 pm    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=es)       |
 | Twitch Account Settings                    | 18/12/2026, 6:10:40 pm    | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=es)                     |
-| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=es)                                    |
-| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es)                             |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=es)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=es)                       |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es)                              |

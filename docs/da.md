@@ -9,7 +9,6 @@
 | How To Use Extensions           | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=da)            |
 | Creating An Account With Twitch | 16/12/2026, 11:18:21 am   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=da)  |
 | Stream Summary                  | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=da)                   |
-| Chat Commands                   | 11/11/2026, 6:42:59 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=da)                    |
 
 
 

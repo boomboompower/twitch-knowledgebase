@@ -60,7 +60,6 @@
 | Partner Settings Guide                     | 21/11/2026, 8:49:11 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=it)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=it)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=it)                                |
-| Chat Commands                              | 11/11/2026, 6:43:01 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=it)                               |
 
 
 

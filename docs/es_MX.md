@@ -6,6 +6,18 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Twitch Unity Guilds                        | 23/12/2026, 9:18:48 am    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=es_MX)                         |
+| Power Ups                                  | 23/12/2026, 9:04:13 am    | [Link](https://help.twitch.tv/s/article/power-ups?language=es_MX)                                   |
+| Stream Power Ups                           | 23/12/2026, 9:04:12 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=es_MX)                            |
+| Age Verification                           | 23/12/2026, 8:21:43 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es_MX)                            |
+| Partner Onboarding Guide                   | 23/12/2026, 7:42:54 am    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=es_MX)                    |
+| Streamer Benefits                          | 23/12/2026, 7:42:50 am    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=es_MX)                           |
+| Dj Program Faq                             | 23/12/2026, 7:14:38 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es_MX)                              |
+| How To Use Badges                          | 23/12/2026, 7:12:11 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es_MX)                           |
+| Managing Roles For Your Channel            | 23/12/2026, 7:12:08 am    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=es_MX)             |
+| Artist Badge Attribution                   | 23/12/2026, 7:12:04 am    | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=es_MX)                    |
+| Ukraine Tax Withholding                    | 23/12/2026, 6:29:37 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=es_MX)                     |
+| How To Use Extensions                      | 22/12/2026, 2:22:48 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=es_MX)                       |
 | Experiments                                | 19/12/2026, 11:38:32 am   | [Link](https://help.twitch.tv/s/article/experiments?language=es_MX)                                 |
 | Digital Services Act Ads                   | 19/12/2026, 10:07:06 am   | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=es_MX)                    |
 | Legendary Emotes                           | 19/12/2026, 8:46:00 am    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=es_MX)                            |
@@ -19,21 +31,11 @@
 | Streamer Shouts                            | 19/12/2026, 3:10:39 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es_MX)                             |
 | Pokemon Chat Badges                        | 18/12/2026, 5:05:59 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                         |
 | Drops Troubleshooting                      | 17/12/2026, 9:33:33 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                       |
-| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=es_MX)                         |
-| How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=es_MX)                       |
-| Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=es_MX)                              |
-| Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=es_MX)                    |
-| How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=es_MX)                           |
-| Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=es_MX)             |
-| Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=es_MX)                                   |
-| Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es_MX)                            |
 | Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=es_MX)                                 |
 | Music Options For Streamers                | 14/12/2026, 8:18:23 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=es_MX)                 |
 | Pinata                                     | 13/12/2026, 5:26:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=es_MX)                                      |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es_MX)                                   |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=es_MX)                             |
-| Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=es_MX)                           |
-| Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=es_MX)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=es_MX)                     |
 | How To Provide Feedback                    | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=es_MX)                     |
 | Family Center                              | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=es_MX)                               |
@@ -59,7 +61,6 @@
 | Partner Settings Guide                     | 21/11/2026, 8:49:12 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=es_MX)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=es_MX)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=es_MX)                                |
-| Chat Commands                              | 11/11/2026, 6:43:01 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=es_MX)                               |
 
 
 
@@ -368,6 +369,8 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Stream Power Ups              | 23/12/2026, 9:04:12 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=es_MX)               |
+| Ukraine Tax Withholding       | 23/12/2026, 6:29:37 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=es_MX)        |
 | Germany Invoice               | 09/12/2026, 11:22:08 am   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=es_MX)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=es_MX)  |
 

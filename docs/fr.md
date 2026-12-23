@@ -6,6 +6,9 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Mod View                                   | 23/12/2026, 0:09:19 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=fr)                                    |
+| Stream Manager                             | 23/12/2026, 0:08:36 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=fr)                              |
+| Streamer Shouts                            | 22/12/2026, 10:49:10 pm   | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=fr)                             |
 | Experiments                                | 21/12/2026, 7:28:48 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=fr)                                 |
 | Legendary Emotes                           | 21/12/2026, 6:55:26 pm    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=fr)                            |
 | Digital Services Act Ads                   | 21/12/2026, 6:46:13 pm    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=fr)                    |
@@ -16,8 +19,6 @@
 | Creating An Account With Twitch            | 18/12/2026, 9:57:48 pm    | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=fr)             |
 | Pokemon Chat Badges                        | 18/12/2026, 5:02:33 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=fr)                         |
 | Drops Troubleshooting                      | 18/12/2026, 5:02:27 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                       |
-| Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=fr)                                    |
-| Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=fr)                             |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=fr)                       |
 | Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                              |
@@ -63,7 +64,6 @@
 | Shared Hype Train                          | 12/11/2026, 1:07:33 am    | [Link](https://help.twitch.tv/s/article/shared-hype-train?language=fr)                           |
 | Shared Viewership                          | 12/11/2026, 1:07:32 am    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=fr)                           |
 | Shared Chat                                | 12/11/2026, 1:07:30 am    | [Link](https://help.twitch.tv/s/article/shared-chat?language=fr)                                 |
-| Chat Commands                              | 12/11/2026, 1:07:30 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=fr)                               |
 
 
 

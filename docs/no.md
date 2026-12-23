@@ -8,7 +8,6 @@
 |---------------------------------|---------------------------|---------------------------------------------------------------------------------------|
 | Creating An Account With Twitch | 16/12/2026, 11:18:21 am   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=no)  |
 | Stream Summary                  | 03/12/2026, 10:22:40 am   | [Link](https://help.twitch.tv/s/article/stream-summary?language=no)                   |
-| Chat Commands                   | 11/11/2026, 6:42:59 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=no)                    |
 
 
 
