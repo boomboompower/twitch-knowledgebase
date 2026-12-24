@@ -6,6 +6,15 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Partner Onboarding Guide                   | 23/12/2026, 6:37:56 pm    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=pt_BR)                    |
+| Streamer Benefits                          | 23/12/2026, 6:17:14 pm    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=pt_BR)                           |
+| Age Verification                           | 23/12/2026, 6:12:08 pm    | [Link](https://help.twitch.tv/s/article/age-verification?language=pt_BR)                            |
+| Ukraine Tax Withholding                    | 23/12/2026, 5:06:57 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=pt_BR)                     |
+| How To Use Badges                          | 23/12/2026, 4:29:34 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=pt_BR)                           |
+| Managing Roles For Your Channel            | 23/12/2026, 4:29:29 pm    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=pt_BR)             |
+| Artist Badge Attribution                   | 23/12/2026, 4:29:28 pm    | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=pt_BR)                    |
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=pt_BR)                                 |
+| Twitch Unity Guilds                        | 23/12/2026, 3:31:12 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=pt_BR)                         |
 | Power Ups                                  | 23/12/2026, 0:01:32 pm    | [Link](https://help.twitch.tv/s/article/power-ups?language=pt_BR)                                   |
 | Stream Power Ups                           | 23/12/2026, 0:01:27 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=pt_BR)                            |
 | Experiments                                | 21/12/2026, 10:12:32 am   | [Link](https://help.twitch.tv/s/article/experiments?language=pt_BR)                                 |
@@ -22,20 +31,12 @@
 | Signing Up Logging In Social Accounts      | 18/12/2026, 9:07:49 am    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=pt_BR)       |
 | Drops Troubleshooting                      | 17/12/2026, 6:56:00 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                       |
 | Pokemon Chat Badges                        | 17/12/2026, 6:55:59 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                         |
-| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=pt_BR)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=pt_BR)                       |
-| Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=pt_BR)                    |
-| How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=pt_BR)                           |
-| Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=pt_BR)             |
-| Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=pt_BR)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=pt_BR)                                 |
 | Music Options For Streamers                | 14/12/2026, 8:52:52 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=pt_BR)                 |
 | Pinata                                     | 14/12/2026, 5:12:08 am    | [Link](https://help.twitch.tv/s/article/pinata?language=pt_BR)                                      |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=pt_BR)                                   |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=pt_BR)                             |
 | Germany Invoice                            | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)                             |
-| Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=pt_BR)                           |
-| Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=pt_BR)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=pt_BR)                     |
 | How To Provide Feedback                    | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=pt_BR)                     |
 | Family Center                              | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=pt_BR)                               |
@@ -373,6 +374,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                   |
 |-------------------------------|---------------------------|----------------------------------------------------------------------------------------|
+| Ukraine Tax Withholding       | 23/12/2026, 5:06:57 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=pt_BR)        |
 | Stream Power Ups              | 23/12/2026, 0:01:27 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=pt_BR)               |
 | Germany Invoice               | 10/12/2026, 11:31:42 pm   | [Link](https://help.twitch.tv/s/article/germany-invoice?language=pt_BR)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=pt_BR)  |

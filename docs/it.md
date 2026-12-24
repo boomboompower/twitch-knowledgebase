@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=it)                                 |
 | Mod View                                   | 21/12/2026, 11:57:26 pm   | [Link](https://help.twitch.tv/s/article/mod-view?language=it)                                    |
 | Stream Manager                             | 21/12/2026, 11:56:56 pm   | [Link](https://help.twitch.tv/s/article/stream-manager?language=it)                              |
 | Streamer Shouts                            | 21/12/2026, 11:46:04 pm   | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=it)                             |
@@ -27,7 +28,6 @@
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=it)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=it)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=it)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=it)                                 |
 | Pinata                                     | 14/12/2026, 4:40:23 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=it)                                      |
 | Music Options For Streamers                | 13/12/2026, 4:37:57 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=it)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=it)                                   |
@@ -60,6 +60,7 @@
 | Partner Settings Guide                     | 21/11/2026, 8:49:11 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=it)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=it)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=it)                                |
+| Chat Commands                              | 11/11/2026, 6:43:01 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=it)                               |
 
 
 

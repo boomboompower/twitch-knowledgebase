@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=fr)                                 |
 | Mod View                                   | 23/12/2026, 0:09:19 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=fr)                                    |
 | Stream Manager                             | 23/12/2026, 0:08:36 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=fr)                              |
 | Streamer Shouts                            | 22/12/2026, 10:49:10 pm   | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=fr)                             |
@@ -27,7 +28,6 @@
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=fr)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=fr)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=fr)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=fr)                                 |
 | Music Options For Streamers                | 14/12/2026, 6:40:55 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=fr)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=fr)                                   |
 | Pinata                                     | 12/12/2026, 5:14:39 am    | [Link](https://help.twitch.tv/s/article/pinata?language=fr)                                      |
@@ -64,6 +64,7 @@
 | Shared Hype Train                          | 12/11/2026, 1:07:33 am    | [Link](https://help.twitch.tv/s/article/shared-hype-train?language=fr)                           |
 | Shared Viewership                          | 12/11/2026, 1:07:32 am    | [Link](https://help.twitch.tv/s/article/shared-viewership?language=fr)                           |
 | Shared Chat                                | 12/11/2026, 1:07:30 am    | [Link](https://help.twitch.tv/s/article/shared-chat?language=fr)                                 |
+| Chat Commands                              | 12/11/2026, 1:07:30 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=fr)                               |
 
 
 

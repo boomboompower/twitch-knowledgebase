@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=en_US)                                 |
 | Mod View                                   | 17/12/2026, 11:00:15 am   | [Link](https://help.twitch.tv/s/article/mod-view?language=en_US)                                    |
 | Stream Manager                             | 17/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/stream-manager?language=en_US)                              |
 | Streamer Shouts                            | 17/12/2026, 8:38:50 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=en_US)                             |
@@ -24,7 +25,6 @@
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=en_US)                                   |
 | Stream Power Ups                           | 16/12/2026, 10:59:33 am   | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=en_US)                            |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=en_US)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=en_US)                                 |
 | Ukraine Tax Withholding                    | 15/12/2026, 8:51:16 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=en_US)                     |
 | Reactions                                  | 12/12/2026, 10:50:58 am   | [Link](https://help.twitch.tv/s/article/reactions?language=en_US)                                   |
 | Music Options For Streamers                | 12/12/2026, 9:01:55 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=en_US)                 |
@@ -63,6 +63,7 @@
 | Partner Settings Guide                     | 21/11/2026, 8:49:11 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=en_US)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:41 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=en_US)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=en_US)                                |
+| Chat Commands                              | 11/11/2026, 6:42:59 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=en_US)                               |
 
 
 

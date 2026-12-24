@@ -6,6 +6,14 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| How To Use Extensions                      | 23/12/2026, 5:36:20 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=ja)                       |
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=ja)                                 |
+| Streamer Benefits                          | 23/12/2026, 1:38:47 pm    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=ja)                           |
+| Partner Onboarding Guide                   | 23/12/2026, 1:38:44 pm    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=ja)                    |
+| Age Verification                           | 23/12/2026, 1:28:48 pm    | [Link](https://help.twitch.tv/s/article/age-verification?language=ja)                            |
+| Power Ups                                  | 23/12/2026, 1:15:35 pm    | [Link](https://help.twitch.tv/s/article/power-ups?language=ja)                                   |
+| Stream Power Ups                           | 23/12/2026, 1:15:32 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=ja)                            |
+| Twitch Unity Guilds                        | 23/12/2026, 0:25:32 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=ja)                         |
 | Experiments                                | 21/12/2026, 6:39:37 pm    | [Link](https://help.twitch.tv/s/article/experiments?language=ja)                                 |
 | Digital Services Act Ads                   | 21/12/2026, 6:32:30 pm    | [Link](https://help.twitch.tv/s/article/digital-services-act-ads?language=ja)                    |
 | Legendary Emotes                           | 21/12/2026, 6:27:06 pm    | [Link](https://help.twitch.tv/s/article/legendary-emotes?language=ja)                            |
@@ -24,18 +32,11 @@
 | Signing Up Logging In Social Accounts      | 18/12/2026, 8:21:36 pm    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=ja)       |
 | Why Cant I Chat                            | 18/12/2026, 8:18:08 pm    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=ja)                             |
 | About Bans Blocking And Suspensions        | 18/12/2026, 8:18:05 pm    | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=ja)         |
-| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=ja)                         |
-| How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=ja)                       |
-| Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=ja)                                   |
-| Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=ja)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=ja)                                 |
 | Music Options For Streamers                | 14/12/2026, 7:31:58 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=ja)                 |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=ja)                                   |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=ja)                             |
 | Pinata                                     | 10/12/2026, 11:45:32 pm   | [Link](https://help.twitch.tv/s/article/pinata?language=ja)                                      |
 | Germany Invoice                            | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)                             |
-| Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=ja)                           |
-| Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=ja)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=ja)                     |
 | How To Provide Feedback                    | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=ja)                     |
 | Family Center                              | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=ja)                               |
@@ -375,6 +376,7 @@
 
 | Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
 |-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
+| Stream Power Ups              | 23/12/2026, 1:15:32 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=ja)               |
 | Ukraine Tax Withholding       | 21/12/2026, 1:23:42 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=ja)        |
 | Germany Invoice               | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)                |
 | Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=ja)  |

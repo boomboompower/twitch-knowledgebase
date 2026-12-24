@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=de)                                 |
 | Stream Manager                             | 23/12/2026, 0:56:37 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=de)                              |
 | Mod View                                   | 23/12/2026, 0:56:33 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=de)                                    |
 | Streamer Shouts                            | 22/12/2026, 8:39:05 pm    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=de)                             |
@@ -27,7 +28,6 @@
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=de)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=de)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=de)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=de)                                 |
 | Music Options For Streamers                | 12/12/2026, 7:36:38 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=de)                 |
 | Reactions                                  | 12/12/2026, 10:50:58 am   | [Link](https://help.twitch.tv/s/article/reactions?language=de)                                   |
 | Pinata                                     | 11/12/2026, 8:30:25 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=de)                                      |

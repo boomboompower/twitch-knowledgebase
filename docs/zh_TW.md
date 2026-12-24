@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=zh_TW)                                 |
 | Signing Up Logging In Social Accounts      | 20/12/2026, 11:30:57 pm   | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=zh_TW)       |
 | Twitch Account Settings                    | 20/12/2026, 11:30:54 pm   | [Link](https://help.twitch.tv/s/article/twitch-account-settings?language=zh_TW)                     |
 | Creating An Account With Twitch            | 20/12/2026, 11:30:54 pm   | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=zh_TW)             |
@@ -27,7 +28,6 @@
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=zh_TW)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=zh_TW)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=zh_TW)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=zh_TW)                                 |
 | Pinata                                     | 14/12/2026, 7:41:47 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=zh_TW)                                      |
 | Music Options For Streamers                | 12/12/2026, 6:31:47 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=zh_TW)                 |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=zh_TW)                                   |

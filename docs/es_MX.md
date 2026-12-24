@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=es_MX)                                 |
 | Twitch Unity Guilds                        | 23/12/2026, 9:18:48 am    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=es_MX)                         |
 | Power Ups                                  | 23/12/2026, 9:04:13 am    | [Link](https://help.twitch.tv/s/article/power-ups?language=es_MX)                                   |
 | Stream Power Ups                           | 23/12/2026, 9:04:12 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=es_MX)                            |
@@ -31,7 +32,6 @@
 | Streamer Shouts                            | 19/12/2026, 3:10:39 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es_MX)                             |
 | Pokemon Chat Badges                        | 18/12/2026, 5:05:59 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=es_MX)                         |
 | Drops Troubleshooting                      | 17/12/2026, 9:33:33 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=es_MX)                       |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=es_MX)                                 |
 | Music Options For Streamers                | 14/12/2026, 8:18:23 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=es_MX)                 |
 | Pinata                                     | 13/12/2026, 5:26:47 am    | [Link](https://help.twitch.tv/s/article/pinata?language=es_MX)                                      |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es_MX)                                   |
@@ -61,6 +61,7 @@
 | Partner Settings Guide                     | 21/11/2026, 8:49:12 am    | [Link](https://help.twitch.tv/s/article/partner-settings-guide?language=es_MX)                      |
 | Alerts By Twitch Faq                       | 20/11/2026, 5:42:42 am    | [Link](https://help.twitch.tv/s/article/alerts-by-twitch-faq?language=es_MX)                        |
 | Twitch On Tv                               | 18/11/2026, 7:41:02 am    | [Link](https://help.twitch.tv/s/article/twitch-on-tv?language=es_MX)                                |
+| Chat Commands                              | 11/11/2026, 6:43:01 am    | [Link](https://help.twitch.tv/s/article/chat-commands?language=es_MX)                               |
 
 
 

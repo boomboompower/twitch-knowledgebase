@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=es)                                 |
 | Streamer Shouts                            | 23/12/2026, 0:26:39 am    | [Link](https://help.twitch.tv/s/article/streamer-shouts?language=es)                             |
 | Stream Manager                             | 23/12/2026, 0:25:58 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=es)                              |
 | Mod View                                   | 23/12/2026, 0:25:44 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=es)                                    |
@@ -27,7 +28,6 @@
 | Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=es)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=es)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=es)                            |
-| Bonus Round                                | 15/12/2026, 10:00:58 am   | [Link](https://help.twitch.tv/s/article/bonus-round?language=es)                                 |
 | Music Options For Streamers                | 15/12/2026, 1:51:13 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=es)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=es)                                   |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=es)                             |
