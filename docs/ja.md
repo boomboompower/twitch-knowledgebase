@@ -371,15 +371,3 @@
 
 
 
-## Article-weekly
-> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
-
-| Name                          | Last Updated (dd/mm/yyyy) | Link                                                                                |
-|-------------------------------|---------------------------|-------------------------------------------------------------------------------------|
-| Stream Power Ups              | 23/12/2026, 1:15:32 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=ja)               |
-| Ukraine Tax Withholding       | 21/12/2026, 1:23:42 pm    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=ja)        |
-| Germany Invoice               | 10/12/2026, 7:42:17 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=ja)                |
-| Streaming From A Game Console | 01/12/2026, 9:26:13 am    | [Link](https://help.twitch.tv/s/article/streaming-from-a-game-console?language=ja)  |
-
-
-

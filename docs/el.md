@@ -17,7 +17,6 @@
 | Name               | Last Updated (dd/mm/yyyy) | Link                                                                     |
 |--------------------|---------------------------|--------------------------------------------------------------------------|
 | Twitch Turbo Guide | 16/05/2026, 6:14:48 am    | [Link](https://help.twitch.tv/s/article/twitch-turbo-guide?language=el)  |
-| Account Hacked     | 18/04/2026, 6:39:18 am    | [Link](https://help.twitch.tv/s/article/account-hacked?language=el)      |
 
 
 
