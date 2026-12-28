@@ -14,7 +14,7 @@ off the automatically generated sitemaps provided by twitch. Articles are separa
 | Chinese (Traditional, Taiwan) | 23/12/2026, 3:35:51 pm    | 311 article(s) | [View](docs/zh_TW.md)  |
 | Czech                         | 03/12/2026, 10:22:40 am   | 17 article(s)  | [View](docs/cs.md)     |
 | Danish                        | 16/12/2026, 0:36:29 pm    | 24 article(s)  | [View](docs/da.md)     |
-| Dutch (Netherlands)           | 16/12/2026, 11:18:21 am   | 30 article(s)  | [View](docs/nl_NL.md)  |
+| Dutch (Netherlands)           | 16/12/2026, 11:18:21 am   | 29 article(s)  | [View](docs/nl_NL.md)  |
 | English (United States)       | 23/12/2026, 3:35:51 pm    | 359 article(s) | [View](docs/en_US.md)  |
 | Finnish                       | 16/12/2026, 11:18:21 am   | 22 article(s)  | [View](docs/fi.md)     |
 | French                        | 23/12/2026, 3:35:51 pm    | 312 article(s) | [View](docs/fr.md)     |
@@ -25,7 +25,7 @@ off the automatically generated sitemaps provided by twitch. Articles are separa
 | Japanese                      | 23/12/2026, 5:36:20 pm    | 314 article(s) | [View](docs/ja.md)     |
 | Norwegian                     | 16/12/2026, 11:18:21 am   | 24 article(s)  | [View](docs/no.md)     |
 | Polish                        | 17/12/2026, 11:00:15 am   | 167 article(s) | [View](docs/pl.md)     |
-| Portuguese (Brazil)           | 23/12/2026, 6:37:56 pm    | 312 article(s) | [View](docs/pt_BR.md)  |
+| Portuguese (Brazil)           | 28/12/2026, 11:50:08 am   | 312 article(s) | [View](docs/pt_BR.md)  |
 | Portuguese (Portugal)         | 16/12/2026, 11:23:17 am   | 35 article(s)  | [View](docs/pt_PT.md)  |
 | Russian                       | 17/12/2026, 11:00:15 am   | 168 article(s) | [View](docs/ru.md)     |
 | Spanish                       | 23/12/2026, 3:35:51 pm    | 311 article(s) | [View](docs/es.md)     |

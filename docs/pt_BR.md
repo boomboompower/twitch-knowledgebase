@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                                |
 |--------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------|
+| How To Use Extensions                      | 28/12/2026, 11:50:08 am   | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=pt_BR)                       |
 | Partner Onboarding Guide                   | 23/12/2026, 6:37:56 pm    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=pt_BR)                    |
 | Streamer Benefits                          | 23/12/2026, 6:17:14 pm    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=pt_BR)                           |
 | Age Verification                           | 23/12/2026, 6:12:08 pm    | [Link](https://help.twitch.tv/s/article/age-verification?language=pt_BR)                            |
@@ -31,7 +32,6 @@
 | Signing Up Logging In Social Accounts      | 18/12/2026, 9:07:49 am    | [Link](https://help.twitch.tv/s/article/signing-up-logging-in-social-accounts?language=pt_BR)       |
 | Drops Troubleshooting                      | 17/12/2026, 6:56:00 am    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=pt_BR)                       |
 | Pokemon Chat Badges                        | 17/12/2026, 6:55:59 am    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=pt_BR)                         |
-| How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=pt_BR)                       |
 | Music Options For Streamers                | 14/12/2026, 8:52:52 am    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=pt_BR)                 |
 | Pinata                                     | 14/12/2026, 5:12:08 am    | [Link](https://help.twitch.tv/s/article/pinata?language=pt_BR)                                      |
 | Reactions                                  | 12/12/2026, 10:51:00 am   | [Link](https://help.twitch.tv/s/article/reactions?language=pt_BR)                                   |
