@@ -6,6 +6,13 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Streamer Benefits                          | 29/12/2026, 7:37:47 am    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=fr)                           |
+| Partner Onboarding Guide                   | 29/12/2026, 7:37:44 am    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=fr)                    |
+| Dj Program Faq                             | 29/12/2026, 6:31:19 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                              |
+| How To Use Badges                          | 29/12/2026, 5:28:57 am    | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=fr)                           |
+| Managing Roles For Your Channel            | 29/12/2026, 5:28:52 am    | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=fr)             |
+| Artist Badge Attribution                   | 29/12/2026, 5:28:49 am    | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=fr)                    |
+| Ukraine Tax Withholding                    | 29/12/2026, 2:55:07 am    | [Link](https://help.twitch.tv/s/article/ukraine-tax-withholding?language=fr)                     |
 | Bonus Round                                | 23/12/2026, 3:35:51 pm    | [Link](https://help.twitch.tv/s/article/bonus-round?language=fr)                                 |
 | Mod View                                   | 23/12/2026, 0:09:19 am    | [Link](https://help.twitch.tv/s/article/mod-view?language=fr)                                    |
 | Stream Manager                             | 23/12/2026, 0:08:36 am    | [Link](https://help.twitch.tv/s/article/stream-manager?language=fr)                              |
@@ -22,10 +29,6 @@
 | Drops Troubleshooting                      | 18/12/2026, 5:02:27 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                       |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=fr)                       |
-| Dj Program Faq                             | 16/12/2026, 11:21:18 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                              |
-| Artist Badge Attribution                   | 16/12/2026, 11:20:23 am   | [Link](https://help.twitch.tv/s/article/artist-badge-attribution?language=fr)                    |
-| How To Use Badges                          | 16/12/2026, 11:20:11 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=fr)                           |
-| Managing Roles For Your Channel            | 16/12/2026, 11:19:42 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=fr)             |
 | Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=fr)                                   |
 | Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=fr)                            |
 | Music Options For Streamers                | 14/12/2026, 6:40:55 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=fr)                 |
@@ -33,8 +36,6 @@
 | Pinata                                     | 12/12/2026, 5:14:39 am    | [Link](https://help.twitch.tv/s/article/pinata?language=fr)                                      |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=fr)                             |
 | Germany Invoice                            | 10/12/2026, 2:34:03 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=fr)                             |
-| Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=fr)                           |
-| Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=fr)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=fr)                     |
 | How To Provide Feedback                    | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=fr)                     |
 | Family Center                              | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=fr)                               |

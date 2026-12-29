@@ -369,3 +369,12 @@
 
 
 
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name             | Last Updated (dd/mm/yyyy) | Link                                                                      |
+|------------------|---------------------------|---------------------------------------------------------------------------|
+| Stream Power Ups | 23/12/2026, 0:01:27 pm    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=pt_BR)  |
+
+
+
