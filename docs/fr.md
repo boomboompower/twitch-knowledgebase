@@ -6,6 +6,9 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Power Ups                                  | 30/12/2026, 3:21:35 am    | [Link](https://help.twitch.tv/s/article/power-ups?language=fr)                                   |
+| Stream Power Ups                           | 30/12/2026, 3:21:32 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=fr)                            |
+| Age Verification                           | 30/12/2026, 2:36:50 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=fr)                            |
 | Streamer Benefits                          | 29/12/2026, 7:37:47 am    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=fr)                           |
 | Partner Onboarding Guide                   | 29/12/2026, 7:37:44 am    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=fr)                    |
 | Dj Program Faq                             | 29/12/2026, 6:31:19 am    | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=fr)                              |
@@ -29,8 +32,6 @@
 | Drops Troubleshooting                      | 18/12/2026, 5:02:27 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                       |
 | Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=fr)                       |
-| Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=fr)                                   |
-| Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=fr)                            |
 | Music Options For Streamers                | 14/12/2026, 6:40:55 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=fr)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=fr)                                   |
 | Pinata                                     | 12/12/2026, 5:14:39 am    | [Link](https://help.twitch.tv/s/article/pinata?language=fr)                                      |
@@ -367,6 +368,15 @@
 | Streamer Notifications Preferences                | 22/10/2021, 8:52:23 am    | [Link](https://help.twitch.tv/s/article/streamer-notifications-preferences?language=fr)                 |
 | Smart Notification Setting                        | 22/10/2021, 8:52:22 am    | [Link](https://help.twitch.tv/s/article/smart-notification-setting?language=fr)                         |
 | Markdown Basics                                   | 22/10/2021, 8:39:56 am    | [Link](https://help.twitch.tv/s/article/markdown-basics?language=fr)                                    |
+
+
+
+## Article-weekly
+> [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
+
+| Name             | Last Updated (dd/mm/yyyy) | Link                                                                   |
+|------------------|---------------------------|------------------------------------------------------------------------|
+| Stream Power Ups | 30/12/2026, 3:21:32 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=fr)  |
 
 
 
