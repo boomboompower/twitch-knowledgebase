@@ -6,6 +6,7 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Twitch Unity Guilds                        | 31/12/2026, 9:38:43 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | Power Ups                                  | 30/12/2026, 3:21:35 am    | [Link](https://help.twitch.tv/s/article/power-ups?language=fr)                                   |
 | Stream Power Ups                           | 30/12/2026, 3:21:32 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=fr)                            |
 | Age Verification                           | 30/12/2026, 2:36:50 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=fr)                            |
@@ -30,7 +31,6 @@
 | Creating An Account With Twitch            | 18/12/2026, 9:57:48 pm    | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=fr)             |
 | Pokemon Chat Badges                        | 18/12/2026, 5:02:33 pm    | [Link](https://help.twitch.tv/s/article/pokemon-chat-badges?language=fr)                         |
 | Drops Troubleshooting                      | 18/12/2026, 5:02:27 pm    | [Link](https://help.twitch.tv/s/article/drops-troubleshooting?language=fr)                       |
-| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=fr)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=fr)                       |
 | Music Options For Streamers                | 14/12/2026, 6:40:55 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=fr)                 |
 | Reactions                                  | 12/12/2026, 10:50:59 am   | [Link](https://help.twitch.tv/s/article/reactions?language=fr)                                   |

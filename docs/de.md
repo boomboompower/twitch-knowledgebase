@@ -6,6 +6,12 @@
 
 | Name                                       | Last Updated (dd/mm/yyyy) | Link                                                                                             |
 |--------------------------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
+| Twitch Unity Guilds                        | 01/01/2027, 2:35:04 am    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=de)                         |
+| Power Ups                                  | 01/01/2027, 1:44:29 am    | [Link](https://help.twitch.tv/s/article/power-ups?language=de)                                   |
+| Stream Power Ups                           | 01/01/2027, 1:44:27 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=de)                            |
+| Age Verification                           | 01/01/2027, 0:37:23 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=de)                            |
+| Streamer Benefits                          | 01/01/2027, 0:23:21 am    | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=de)                           |
+| Partner Onboarding Guide                   | 01/01/2027, 0:23:14 am    | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=de)                    |
 | Dj Program Faq                             | 31/12/2026, 10:24:09 am   | [Link](https://help.twitch.tv/s/article/dj-program-faq?language=de)                              |
 | Managing Roles For Your Channel            | 31/12/2026, 10:13:10 am   | [Link](https://help.twitch.tv/s/article/Managing-Roles-for-your-Channel?language=de)             |
 | How To Use Badges                          | 31/12/2026, 10:13:02 am   | [Link](https://help.twitch.tv/s/article/how-to-use-badges?language=de)                           |
@@ -25,17 +31,12 @@
 | Creating An Account With Twitch            | 18/12/2026, 9:22:04 pm    | [Link](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=de)             |
 | About Bans Blocking And Suspensions        | 18/12/2026, 9:16:34 pm    | [Link](https://help.twitch.tv/s/article/about-bans-blocking-and-suspensions?language=de)         |
 | Why Cant I Chat                            | 18/12/2026, 9:16:31 pm    | [Link](https://help.twitch.tv/s/article/why-cant-i-chat?language=de)                             |
-| Twitch Unity Guilds                        | 16/12/2026, 0:59:52 pm    | [Link](https://help.twitch.tv/s/article/twitch-unity-guilds?language=de)                         |
 | How To Use Extensions                      | 16/12/2026, 0:36:29 pm    | [Link](https://help.twitch.tv/s/article/how-to-use-extensions?language=de)                       |
-| Power Ups                                  | 16/12/2026, 10:59:52 am   | [Link](https://help.twitch.tv/s/article/power-ups?language=de)                                   |
-| Age Verification                           | 16/12/2026, 4:17:57 am    | [Link](https://help.twitch.tv/s/article/age-verification?language=de)                            |
 | Music Options For Streamers                | 12/12/2026, 7:36:38 pm    | [Link](https://help.twitch.tv/s/article/music-options-for-streamers?language=de)                 |
 | Reactions                                  | 12/12/2026, 10:50:58 am   | [Link](https://help.twitch.tv/s/article/reactions?language=de)                                   |
 | Pinata                                     | 11/12/2026, 8:30:25 pm    | [Link](https://help.twitch.tv/s/article/pinata?language=de)                                      |
 | Video On Demand                            | 11/12/2026, 6:29:57 am    | [Link](https://help.twitch.tv/s/article/video-on-demand?language=de)                             |
 | Germany Invoice                            | 10/12/2026, 9:26:07 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=de)                             |
-| Streamer Benefits                          | 10/12/2026, 11:50:42 am   | [Link](https://help.twitch.tv/s/article/streamer-benefits?language=de)                           |
-| Partner Onboarding Guide                   | 10/12/2026, 11:50:31 am   | [Link](https://help.twitch.tv/s/article/partner-onboarding-guide?language=de)                    |
 | Twitch Research Surveys                    | 10/12/2026, 8:23:19 am    | [Link](https://help.twitch.tv/s/article/twitch-research-surveys?language=de)                     |
 | How To Provide Feedback                    | 10/12/2026, 8:22:34 am    | [Link](https://help.twitch.tv/s/article/how-to-provide-feedback?language=de)                     |
 | Family Center                              | 10/12/2026, 8:17:43 am    | [Link](https://help.twitch.tv/s/article/family-center?language=de)                               |
@@ -373,9 +374,10 @@
 ## Article-weekly
 > [Go back](../README.md) to the main page | [Go to](https://help.twitch.tv/s/sitemap-topicarticle-weekly.xml) this sitemap
 
-| Name            | Last Updated (dd/mm/yyyy) | Link                                                                  |
-|-----------------|---------------------------|-----------------------------------------------------------------------|
-| Germany Invoice | 10/12/2026, 9:26:07 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=de)  |
+| Name             | Last Updated (dd/mm/yyyy) | Link                                                                   |
+|------------------|---------------------------|------------------------------------------------------------------------|
+| Stream Power Ups | 01/01/2027, 1:44:27 am    | [Link](https://help.twitch.tv/s/article/stream-power-ups?language=de)  |
+| Germany Invoice  | 10/12/2026, 9:26:07 pm    | [Link](https://help.twitch.tv/s/article/germany-invoice?language=de)   |
 
 
 
